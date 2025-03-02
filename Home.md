@@ -87,8 +87,50 @@ StickHD: in 2024 Amazon changed the retail product name to Fire TV Stick HD, cam
 Mantra: software build is common with AFTKR/karat, stub version of Ambient Experience, TiramisuBootSupport?.  
 
 
-### Kindle e-ink readers & tablets
+### Kindle e-ink readers
 (they were not in scope)
+
+### Kindle tablets
+(As of 2025-03-02 this is mostly a reformatted version of https://wikidevi.wi-cat.ru/Amazon_Kindle_Devices#Models with a few details added/clarified.)
+|BuildModel/Codename | amznDtid | Model no | FCC ID | Retail name|Misc|
+|---                 |---       |---       |---     |---         |--- |
+|"Kindle Fire"/otter	|		|		|D01400?|Kindle Fire (2011, 1st Gen) | DSN prefix: D01E / TI OMAP4430HS / blaze?|
+|KFJWI/jem		|		|XSX-1013?	|3HT7G  |Kindle Fire HD 8.9 Wi-Fi (2012, 2nd Gen) |Anatel 00796-13-07031 / TI OMAP4470HS|
+|KFJWA/jem		|		|		|	|Kindle Fire HD 8.9 WAN (2012, 2nd Gen)	|TI OMAP4470HS|
+|KFTT/tate		|		|YJM-0725	|X43Z60 |Kindle Fire HD 7 (2012, 2nd Gen) |Anatel 00797-13-07031 / TI OMAP4460HS|
+|KFOT/otter2		|		|ZEV-1229	|D01400?|Kindle Fire (2012, 2nd Gen) |DSN prefix: D026 (Model & FCC ID ZEV-1229 at the back of device) / TI OMAP4430HS|
+|KFSOWI/soho		|		|S55-1210	|P48WVB4|Kindle Fire HD 7 (2013, 3rd Gen) |IC: 10908A-1210 / Anatel 02864-13-07031 / TI OMAP4470HS|
+|KFAPWA/apollo		|		|		|	|Kindle Fire HDX 8.9 WAN (2013, 3rd Gen) |Qualcomm APQ8074 / TBD: see if models match specific markets GX034QT => S5R-3490, GL056ZE => S5R-4940, GR043KL => S5R-5580|
+|KFAPWI/apollo    	|		|S5R-2670	|GU045RW|Kindle Fire HDX 8.9 Wi-Fi (2013, 3rd Gen) |Qualcomm APQ8074|
+|KFTHWA/thor		|		|		|	|Kindle Fire HDX 7 WAN (2013, 3rd Gen) |Qualcomm APQ8074|
+|KFTHWI/thor		|		|S2F-8560	|C9R6QM |Kindle Fire HDX 7 Wi-Fi (2013, 3rd Gen) |IC: 10888A-8560 / Anatel 03047-13-07031 / Qualcomm APQ8074|
+|KFARWI/ariel		|		|2ABO8-1210	|PW98VM |Fire HD 6 (2014, 4th Gen) |Mediatek MT8135V|
+|KFASWI/ariel7		|		|2ABPA-3916	|SQ46CW |Fire HD 7 (2014, 4th Gen) |IC: 11677A-3916 / Anatel 01989-14-01812 / Mediatek MT8135V|
+|KFSAWA/saturn		|		|		|       |Fire HDX 8.9 WAN (2014, 4th Gen) |Qualcomm MSM8084|
+|KFSAWI/saturn		|		|2ABO6-1210	|GPZ45RW|Fire HDX 8.9 Wi-Fi (2014, 4th Gen) |Qualcomm MSM8084|
+|KFFOWI/ford		|		|2AETF-1013	|SV98LN |Fire (7) (2015, 5th Gen) |Mediatek MT8127|
+|KFMEWI/memphis		|		|2ADU6-8274	|SG98EG |Fire HD 8 (2015, 5th Gen) |Mediatek MT8135V|
+|KFTBWI/thebes		|		|2AE26-1229	|SR87MC |Fire HD 10 (2015, 5th Gen) |Mediatek MT8135V|
+|KFTBWI/thebes		|		|2ACBF-6708	|SR87CV	|Fire HD 10 (2015, 5th Gen) | TBD: why two model numbers?|
+|KFGIWI/giza		|		|2AETH-1210	|PR53DC |Fire HD 8 (2016, 6th Gen) |Mediatek MT8163V/B|
+|KFAUWI/austin		|		|2AIP3-8320	|SR043KL|Fire 7 (2017, 7th Gen) |Mediatek MT8127|
+|KFDOWI/douglas		|A38EHHIB10L47V	|2AIP4-4639	|SX034QT|Fire HD 8 (2017, 7th Gen) |Mediatek MT8163V/B|
+|KFSUWI/suez		|		|2AIP5-3975	|SL056ZE|Fire HD 10 (2017, 7th Gen) |Mediatek MT8173M|
+|KFKAWI/karnak		|A1C66CX2XD756O	|2ANXB-5276	|L5S83A |Fire HD 8 (2018, 8th Gen) |Mediatek MT8163V/B|
+|KFKAWI/kayak		|		|2ATNY-8330	|K29A5E	|Fire HD 8 (2019, 9th Gen) |non-retail model leaked via unofficial/second-hand channels|
+|KFMUWI/mustang		|A1Q7QCGNMXAKYW	|2AP7S-6784	|M8S26G |Fire 7 (2019, 9th Gen) |Mediatek MT8163V/B|
+|KFMAWI/maverick	|A1ZB65LA390I4K	|2AP7R-6245	|M2V3R5 |Fire HD 10 (2019, 9th Gen) |Mediatek MT8183|
+|KFONWI/onyx		|		|2ATUQ-6699	|K72LL3 |Fire HD 8 (2020, 10th Gen) |Mediatek MT8168|
+|KFONWI/onyx		|AVU7CPPF2ZRAS	|2ATUQ-6698	|K72LL4 |Fire HD 8 Plus (2020, 10th Gen) |Mediatek MT8168|
+|KFTRWI/trona		|ATNLRCEBX3W4P	|2AWRO-8762	|T76N2B |Fire HD 10 (2021, 11th gen) |IC: 26254-8762 / Mediatek MT8183|
+|KFTRPWI/trona		|A2N49KXGVA18AR	|2AWRO-8767	|T76N2P |Fire HD 10 Plus (2021, 11th gen) |IC: 26254-8767 / Mediatek MT8183|
+|KFQUWI/quartz		|		|2AZSI-7828	|P8AT8Z |Fire 7 (2022, 12th gen) |Mediatek MT8168V/B|
+|KFRAWI/raspite		|		|2A4DH-2576	|R2SP8T |Fire HD 8 (2022, 12th Gen) |IC: 24273-2576 / T:201-2200001 / Mediatek MT8169A|
+|KFRAPWI/raspite	|		|2A4DH-2578	|R2SP9T |Fire HD 8 Plus (2022, 12th Gen) |Mediatek MT8169A|
+|KFTUWI/tungsten	|A2V9UEGZ82H4KZ	|2A4DH-4258	|TG425K |Fire HD 10 (2023, 13th Gen) |IC: 24273-4258 / Mediatek MT8186A|
+|KFSNWI/sunstone	|		|2A4DH-0808	|SU8NST |Fire Max 11 (2023, 13th Gen) |Mediatek MT8188J|
+|KFRASWI/raspite	|		|2A4DH-2576	|R24SB8	|Fire HD 8 4GB (2024, 12th Gen, 2024 release) |IC: 24273-2576 / T: 201-240205 / Mediatek MT8169A|
+
 
 
 ### Credits
@@ -98,8 +140,9 @@ Kudos for the following websites & projects for supplying an endless stream of i
  * https://fhem.de
  * https://github.com/alandtse/alexa_media_player
  * https://github.com/Apollon77/ioBroker.alexa2
- * https://github.com/tonesto7/echo-speaks
  * https://github.com/roastedelectrons/IPSymconEchoRemote
+ * https://github.com/tonesto7/echo-speaks
+ * https://www.ifixit.com
  * https://wiki.postmarketos.org
  * the three backups of Wikidevi after its demise: https://deviwiki.com/wiki https://wikidevi.wi-cat.ru https://techinfodepot.shoutwiki.com/wiki
  * various unboxing videos on YouTube & past listings on eBay for DSN prefixes & giving hints on FCC IDs
