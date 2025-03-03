@@ -89,15 +89,15 @@ Mantra: software build is common with AFTKR/karat, has a stub version of Ambient
 
 
 ### Kindle e-ink readers
-(they were not in scope)
+These were not in scope while compiling this table. For specifications see a terrific comparison table here: https://comparisontabl.es/e-readers/
 
-### Kindle tablets
+### Kindle Fire tablets
 (As of 2025-03-02 this is mostly a reformatted version of https://wikidevi.wi-cat.ru/Amazon_Kindle_Devices#Models with a few details added/clarified.)
 |BuildModel/Codename | amznDtid | Model no | FCC ID | Retail name|Misc|
 |---                 |---       |---       |---     |---         |--- |
 |"Kindle Fire"/otter	|		|D01400?|		|Kindle Fire (2011, 1st Gen) | DSN prefix: D01E / TI OMAP4430HS / blaze?|
-|KFJWI/jem		|		|3HT7G  |XSX-1013?	|Kindle Fire HD 8.9 Wi-Fi (2012, 2nd Gen) |Anatel 00796-13-07031 / TI OMAP4470HS|
 |KFJWA/jem		|		|	|		|Kindle Fire HD 8.9 WAN (2012, 2nd Gen)	|TI OMAP4470HS|
+|KFJWI/jem		|		|3HT7G  |XSX-1013?	|Kindle Fire HD 8.9 Wi-Fi (2012, 2nd Gen) |Anatel 00796-13-07031 / TI OMAP4470HS|
 |KFTT/tate		|		|X43Z60 |YJM-0725	|Kindle Fire HD 7 (2012, 2nd Gen) |Anatel 00797-13-07031 / TI OMAP4460HS|
 |KFOT/otter2		|		|D01400?|ZEV-1229	|Kindle Fire (2012, 2nd Gen) |DSN prefix: D026 (Model & FCC ID ZEV-1229 at the back of device) / TI OMAP4430HS|
 |KFSOWI/soho		|		|P48WVB4|S55-1210	|Kindle Fire HD 7 (2013, 3rd Gen) |IC: 10908A-1210 / Anatel 02864-13-07031 / TI OMAP4470HS|
@@ -109,12 +109,12 @@ Mantra: software build is common with AFTKR/karat, has a stub version of Ambient
 |KFASWI/ariel7		|		|SQ46CW |2ABPA-3916	|Fire HD 7 (2014, 4th Gen) |IC: 11677A-3916 / Anatel 01989-14-01812 / Mediatek MT8135V|
 |KFSAWA/saturn		|		|       |		|Fire HDX 8.9 WAN (2014, 4th Gen) |Qualcomm MSM8084|
 |KFSAWI/saturn		|		|GPZ45RW|2ABO6-1210	|Fire HDX 8.9 Wi-Fi (2014, 4th Gen) |Qualcomm MSM8084|
-|KFFOWI/ford		|		|SV98LN |2AETF-1013	|Fire (7) (2015, 5th Gen) |Mediatek MT8127|
+|KFFOWI/ford		|A2M4YX06LWP8WI	|SV98LN |2AETF-1013	|Fire (7) (2015, 5th Gen) |Mediatek MT8127|
 |KFMEWI/memphis		|		|SG98EG |2ADU6-8274	|Fire HD 8 (2015, 5th Gen) |Mediatek MT8135V|
 |KFTBWI/thebes		|		|SR87MC |2AE26-1229	|Fire HD 10 (2015, 5th Gen) |Mediatek MT8135V|
 |KFTBWI/thebes		|		|SR87CV	|2ACBF-6708	|Fire HD 10 (2015, 5th Gen) | TBD: why two model numbers?|
 |KFGIWI/giza		|		|PR53DC |2AETH-1210	|Fire HD 8 (2016, 6th Gen) |Mediatek MT8163V/B|
-|KFAUWI/austin		|		|SR043KL|2AIP3-8320	|Fire 7 (2017, 7th Gen) |Mediatek MT8127|
+|KFAUWI/austin		|A1J16TEDOYCZTN	|SR043KL|2AIP3-8320	|Fire 7 (2017, 7th Gen) |Mediatek MT8127|
 |KFDOWI/douglas		|A38EHHIB10L47V	|SX034QT|2AIP4-4639	|Fire HD 8 (2017, 7th Gen) |Mediatek MT8163V/B|
 |KFSUWI/suez		|		|SL056ZE|2AIP5-3975	|Fire HD 10 (2017, 7th Gen) |Mediatek MT8173M|
 |KFKAWI/karnak		|A1C66CX2XD756O	|L5S83A |2ANXB-5276	|Fire HD 8 (2018, 8th Gen) |Mediatek MT8163V/B|
@@ -145,5 +145,6 @@ Kudos for the following websites & projects for supplying an endless stream of i
  * https://github.com/tonesto7/echo-speaks
  * https://www.ifixit.com
  * https://wiki.postmarketos.org
+ * https://xdaforums.com
  * the three backups of Wikidevi after its demise: https://deviwiki.com/wiki https://wikidevi.wi-cat.ru https://techinfodepot.shoutwiki.com/wiki
- * various unboxing videos on YouTube & past listings on eBay for DSN prefixes & giving hints on FCC IDs
+ * various unboxing videos on YouTube & listings on eBay for DSN prefixes & giving hints on FCC IDs
