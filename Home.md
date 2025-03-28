@@ -24,7 +24,7 @@ Quick lookup table to help with multiple technical identifiers each device type 
 |?/sapphire      |A27VEYGQBW3YR5  |SXP16E  |2AP68-7277      |G2A0VG  |Echo Link (2018H2) |90%|
 |?/pablo         |A3SSG6GR8UU7SN  |P5B83L  |2AP65-7225      |?       |Echo Sub (2018H2) |IC:24059-7225 / R:201-180503 / T:D18 0111 201 / IFETEL RCPAMP518-1936|
 |?/kyanite       |A2RU4B77X9R9NZ  |K9Y29E  |2AP67-5926      |G2A0VF  |Echo Link Amp (2018H2)|
-|?/cupcake       |A1JJ0KFC4ZPNJ3  |C1125P  |2AP64-2872      |G090VP  |Echo Input (2018H2) |IC:24026-2872 / PCB 30-004100 / Mediatek MT8516BAAA / linux-4.4.22 / DSN G090VV:White, G090VP:Black|
+|AEOCK/cupcake       |A1JJ0KFC4ZPNJ3  |C1125P  |2AP64-2872      |G090VP  |Echo Input (2018H2) |IC:24026-2872 / PCB 30-004100 / Mediatek MT8516BAAA / linux-4.4.22 / DSN G090VV:White, G090VP:Black|
 |?/pascal        |A3FX4UWTP28V1P  |R9P2A5  |2AS3Y-6275      |G2A0V7  |Echo 3rd Gen (2019H2) |R:201-190312 / MLB 30-004831? + MIC 30-004455 + AMP 30-004670 / Mediatek MT8516 / linux-4.4.22 / DSN G2A0V7:Sandstone, G2A14Q:Charcoal, G2A14R, G2A17X:TwilightBlue|
 |?/octave        |A3RBAYBE7VM004  |O2T2V3  |2ARGE-6383      |G2A0XL  |Echo Studio (2019H2) rev1 |IC:24393-6383 / PCB 30-004702 + 30-004706 / Charcoal only / linux-4.4.22 / 90%|
 |AEOCP/crumpet   |A1RABVCI4QCIKC  |C78MP8  |2ARIW-2778      |G090XG  |Echo Dot 3rd Gen (2019H2) rev2 |IC:24412-2778 / R:201-190099 / T:D19 0025 201 / MLB 30-004397 + MIC 30-004398 / Mediatek MT8516BAAA / linux-4.4.22 / DSN G090XG, G0911M, G0911W:HeatherGray, G091B0:Plum, G0913G:KidsEditionRainbow, G09174:KidsEditionRainbow, G09175:KidsEditionFrostBlue / *DonutCrumpet|
@@ -55,7 +55,7 @@ Octave2: Amazon clearly made small changes affecting the radio block when releas
 |AEOCN/cronos    |A1XWJRHALS1REP  |C76N8S  |2AXW2-3476      |G091P3  |Echo Show 5 2nd Gen (2021) |IC:26819-3476 / R:201-210013 / T:D21 0005 201 / Anatel 02910-21-01698 / PCB 01042JN00-35K-G + 01042HD00-42T-G + 01042HE00-42T-G / MediaTek MT8163 / DSN G091MK|
 |?/athena        |A15996VY63BQ2D  |A8H3N2  |2AWTZ-8462      |G091GM  |Echo Show 8 2nd Gen (2021) |DSN G091GG cert refurb?|
 |?/theia         |AIPK7MM90V7TB   |T4E4AT  |2AUPE-8959      |G0B1GB  |Echo Show 10 3rd Gen (2021)|
-|AEOHY/hoya      |A1EIANJ7PNB0Q7  |H6Y2A5  |2AXFL-4269      |G001PJ  |Echo Show 15 (2021) |IC:26454-4269 / PCB 30-006507 + 30-006477 / FireOS 7|
+|AEOHY/hoya      |A1EIANJ7PNB0Q7  |H6Y2A5  |2AXFL-4269      |G001PJ  |Echo Show 15 (2021) |IC:26454-4269 / R:201-210271 / MLB 30-006252 / 30-006507 + 30-006477 / FireOS 7|
 |?/hypnos        |A11QM4H9HGV71H  |H97N6S  |2A4DH-1022      |G09236  |Echo Show 5 3rd Gen (2023) |IC:24273-1022 / Anatel 01339-23-01698 / R: 201-220197 / T: D22 0048 201 / DSN G09236:Charcoal, G09237:GlacierWhite, G09238:CloudBlue / MLB 30-007693 + IOB 30-007393 / Mediatek MT8169BV|
 |?/rhodes        |A2UONLFQW0PADH  |R85SD6  |2A8FC-8523      |G092MM  |Echo Show 8 3rd Gen (2023) |IC:28953-8523 / R:201-230031 / T:D23 0007 201 / DSN G092MM:Charcoal, G092R4:GlacierWhite|
 |?/galileo       |ADMKNMEVNL158   |G6A87E  |2A8UX-2892      |G092JK  |Echo Hub (2024H1) |IC:29429-2892 / Mediatek MT8169 / linux-5.4.86|
@@ -89,7 +89,9 @@ Mantra: software build is common with AFTKR/karat, has a stub version of Ambient
 
 
 ### Kindle e-ink readers
-These were not in scope while compiling this table. For specifications see a terrific comparison table here: https://comparisontabl.es/e-readers/
+These were not in scope while compiling this table. For specifications see a terrific comparison table here: https://comparisontabl.es/e-readers/  
+Found a list of Kindle device type IDs here: https://github.com/NiLuJe/KindleTool/blob/master/tools/kindle_model_sort.py#L42
+
 
 ### Kindle Fire tablets
 (As of 2025-03-02 this is mostly a reformatted version of https://wikidevi.wi-cat.ru/Amazon_Kindle_Devices#Models with a few details added/clarified.)
@@ -106,30 +108,30 @@ These were not in scope while compiling this table. For specifications see a ter
 |KFTHWA/thor		|		|	|		|Kindle Fire HDX 7 WAN (2013, 3rd Gen) |Qualcomm APQ8074|
 |KFTHWI/thor		|A2VZ790DVVI91	|C9R6QM |S2F-8560	|Kindle Fire HDX 7 Wi-Fi (2013, 3rd Gen) |IC: 10888A-8560 / Anatel 03047-13-07031 / Qualcomm APQ8074|
 |KFARWI/ariel		|		|PW98VM |2ABO8-1210	|Fire HD 6 (2014, 4th Gen) |Mediatek MT8135V|
-|KFASWI/aston		|		|SQ46CW |2ABPA-3916	|Fire HD 7 (2014, 4th Gen) |IC: 11677A-3916 / Anatel 01989-14-01812 / Mediatek MT8135V / ariel7? / 90%|
+|KFASWI/aston		|		|SQ46CW |2ABPA-3916	|Fire HD 7 (2014, 4th Gen) |IC: 11677A-3916 / Anatel 01989-14-01812 / Mediatek MT8135V|
 |KFSAWA/saturn		|		|       |		|Fire HDX 8.9 WAN (2014, 4th Gen) |Qualcomm MSM8084|
 |KFSAWI/saturn		|		|GPZ45RW|2ABO6-1210	|Fire HDX 8.9 Wi-Fi (2014, 4th Gen) |Qualcomm MSM8084|
 |KFFOWI/ford		|A2M4YX06LWP8WI	|SV98LN |2AETF-1013	|Fire (7) (2015, 5th Gen) |Mediatek MT8127|
 |KFMEWI/memphis		|		|SG98EG |2ADU6-8274	|Fire HD 8 (2015, 5th Gen) |Mediatek MT8135V|
-|KFTBWI/thebes		|		|SR87MC |2AE26-1229	|Fire HD 10 (2015, 5th Gen) |Mediatek MT8135V|
-|KFTBWI/thebes		|		|SR87CV	|2ACBF-6708	|Fire HD 10 (2015, 5th Gen) | TBD: why two model numbers?|
+|KFTBWI/thebes		|A1S15DUFSI8AUG |SR87MC |2AE26-1229	|Fire HD 10 (2015, 5th Gen) |Mediatek MT8135V|
+|KFTBWI/thebes		|A1S15DUFSI8AUG |SR87CV	|2ACBF-6708	|Fire HD 10 (2015, 5th Gen) |TBD: why two model numbers?|
 |KFGIWI/giza		|		|PR53DC |2AETH-1210	|Fire HD 8 (2016, 6th Gen) |Mediatek MT8163V/B|
 |KFAUWI/austin		|A1J16TEDOYCZTN	|SR043KL|2AIP3-8320	|Fire 7 (2017, 7th Gen) |Mediatek MT8127|
 |KFDOWI/douglas		|A38EHHIB10L47V	|SX034QT|2AIP4-4639	|Fire HD 8 (2017, 7th Gen) |Mediatek MT8163V/B|
-|KFSUWI/suez		|		|SL056ZE|2AIP5-3975	|Fire HD 10 (2017, 7th Gen) |Mediatek MT8173M|
+|KFSUWI/suez		|A3R9S4ZZECZ6YL |SL056ZE|2AIP5-3975	|Fire HD 10 (2017, 7th Gen) |Mediatek MT8173M|
 |KFKAWI/karnak		|A1C66CX2XD756O	|L5S83A |2ANXB-5276	|Fire HD 8 (2018, 8th Gen) |Mediatek MT8163V/B|
-|KFKAWI/kayak		|		|K29A5E	|2ATNY-8330	|Fire HD 8 (2018, 8th Gen) |non-retail model leaked via unofficial/second-hand channels|
+|KFKAWI/kayak		|A3R0CL6IWWD2KR |K29A5E	|2ATNY-8330	|Fire HD 8 (2018, 8th Gen) |non-retail model leaked via unofficial/second-hand channels, runs FireOS6|
 |KFMUWI/mustang		|A1Q7QCGNMXAKYW	|M8S26G |2AP7S-6784	|Fire 7 (2019, 9th Gen) |Mediatek MT8163V/B|
 |KFMAWI/maverick	|A1ZB65LA390I4K	|M2V3R5 |2AP7R-6245	|Fire HD 10 (2019, 9th Gen) |Mediatek MT8183|
-|KFONWI/onyx		|		|K72LL3 |2ATUQ-6699	|Fire HD 8 (2020, 10th Gen) |R:201-190788 / Mediatek MT8168|
+|KFONWI/onyx		|AVU7CPPF2ZRAS?	|K72LL3 |2ATUQ-6699	|Fire HD 8 (2020, 10th Gen) |R:201-190788 / Mediatek MT8168 / 90%|
 |KFONWI/onyx		|AVU7CPPF2ZRAS	|K72LL4 |2ATUQ-6698	|Fire HD 8 Plus (2020, 10th Gen) |R:201-190788 / Mediatek MT8168|
 |KFTRWI/trona		|ATNLRCEBX3W4P	|T76N2B |2AWRO-8762	|Fire HD 10 (2021, 11th gen) |IC: 26254-8762 / Mediatek MT8183|
 |KFTRPWI/trona		|A2N49KXGVA18AR	|T76N2P |2AWRO-8767	|Fire HD 10 Plus (2021, 11th gen) |IC: 26254-8767 / Mediatek MT8183|
-|KFQUWI/quartz		|		|P8AT8Z |2AZSI-7828	|Fire 7 (2022, 12th gen) |Mediatek MT8168V/B|
-|KFRAWI/raspite		|A1TD5Z1R8IWBHA?|R2SP8T |2A4DH-2576	|Fire HD 8 (2022, 12th Gen) |IC: 24273-2576 / T:201-2200001 / Mediatek MT8169A / 90%|
-|KFRAPWI/raspite	|A1TD5Z1R8IWBHA?|R2SP9T |2A4DH-2578	|Fire HD 8 Plus (2022, 12th Gen) |Mediatek MT8169A / 90%|
+|KFQUWI/quartz		|A271DR1789MXDS	|P8AT8Z |2AZSI-7828	|Fire 7 (2022, 12th gen) |Mediatek MT8168V/B|
+|KFRAWI/raspite		|A1TD5Z1R8IWBHA |R2SP8T |2A4DH-2576	|Fire HD 8 (2022, 12th Gen) |IC: 24273-2576 / T:201-2200001 / Mediatek MT8169A|
+|KFRAPWI/raspite	|A1DOD0Z74XEFYC |R2SP9T |2A4DH-2578	|Fire HD 8 Plus (2022, 12th Gen) |Mediatek MT8169A|
 |KFTUWI/tungsten	|A2V9UEGZ82H4KZ	|TG425K |2A4DH-4258	|Fire HD 10 (2023, 13th Gen) |IC: 24273-4258 / Mediatek MT8186A|
-|KFSNWI/sunstone	|		|SU8NST |2A4DH-0808	|Fire Max 11 (2023, 13th Gen) |Mediatek MT8188J|
+|KFSNWI/sunstone	|A2QCPPMSOLGVZE |SU8NST |2A4DH-0808	|Fire Max 11 (2023, 13th Gen) |Mediatek MT8188J|
 |KFRASWI/raspite	|		|R24SB8	|2A4DH-2576	|Fire HD 8 (2024, 12th Gen, 2024 release) |IC: 24273-2576 / T: 201-240205 / Mediatek MT8169A|
 
 
