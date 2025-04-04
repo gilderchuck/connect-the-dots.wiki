@@ -3,6 +3,7 @@ Quick lookup table to help with multiple technical identifiers each device type 
 
 
 ### Notes
+* I'm looking for a bigger open-source project willing to adopt this reference page, please reach out of interested.  
 * 90% in a row means I haven't found more than one source for a piece of information so I have not been able to cross-check it.  
 * Release dates are for the US market, might not be 100% accurate as often they could be pre-ordered earlier.  
 * Please note that a few retail names have changed over time (they seem to be language-specific anyway).  
@@ -118,8 +119,8 @@ Migu: China exclusive version, same device as the Kindle 8th Gen but runs a diff
 |KFASWI/aston		|		|SQ46CW |2ABPA-3916	|Fire HD 7 (2014H2, 4th Gen) |IC: 11677A-3916 / Anatel 01989-14-01812 / Mediatek MT8135V|
 |KFFOWI/ford		|A2M4YX06LWP8WI	|SV98LN |2AETF-1013	|Fire (7) (2015H2, 5th Gen) |Mediatek MT8127|
 |KFMEWI/memphis		|		|SG98EG |2ADU6-8274	|Fire HD 8 (2015, 5th Gen) |Mediatek MT8135V|
-|KFTBWI/thebes		|A1S15DUFSI8AUG |SR87MC |2AE26-1229	|Fire HD 10 (2015, 5th Gen) |Mediatek MT8135V|
-|KFTBWI/thebes		|A1S15DUFSI8AUG |SR87CV	|2ACBF-6708	|Fire HD 10 (2015, 5th Gen) |TBD: why two model numbers?|
+|KFTBWI/thebes		|A1S15DUFSI8AUG |SR87CV	|2ACBF-6708	|Fire HD 10 (2015H2, 5th Gen) |initial version in plastic shell / Mediatek MT8135V|
+|KFTBWI/thebes		|A1S15DUFSI8AUG |SR87MC |2AE26-1229	|Fire HD 10 (2016H1, 5th Gen) |updated version in metal shell / Mediatek MT8135V|
 |KFGIWI/giza		|		|PR53DC |2AETH-1210	|Fire HD 8 (2016, 6th Gen) |Mediatek MT8163V/B|
 |KFAUWI/austin		|A1J16TEDOYCZTN	|SR043KL|2AIP3-8320	|Fire 7 (2017H1, 7th Gen) |Mediatek MT8127|
 |KFDOWI/douglas		|A38EHHIB10L47V	|SX034QT|2AIP4-4639	|Fire HD 8 (2017H1, 7th Gen) |Mediatek MT8163V/B|
@@ -139,10 +140,52 @@ Migu: China exclusive version, same device as the Kindle 8th Gen but runs a diff
 |KFSNWI/sunstone	|A2QCPPMSOLGVZE |SU8NST |2A4DH-0808	|Fire Max 11 (2023, 13th Gen) |Mediatek MT8188J|
 |KFRASWI/raspite	|A17AIVOKIKR4QQ |R24SB8	|2A4DH-2576	|Fire HD 8 (2024, 12th Gen, 2024 release) |IC: 24273-2576 / T: 201-240205 / Mediatek MT8169A|
 
+### Misc IDs
+(Only put these here so I can check newly discovered device type IDs in a single step.)
+
+Commonly misidentified applications:
+|amzDtid | App |
+|---     |---  |
+|A1MPSLFC7L5AFK	|Amazon Shopping App for Android|
+|A1DL2DVDQVK3Q	|Amazon Music for Android|
+|A2825NDLA7WDZV	|Amazon Music for iOS|
+|A2CTZ977SKFQZY	|Kindle Cloud Reader|
+|A1FG5NAKX0MRJL	|Kindle for iOS|
+|A3BHV8OQ3W90PJ	|Kindle for Mac|
+|A2XIMM7ACS4GUS	|Kindle for PC|
+|A43PXU4ZN2AL1	|Prime Video for Android|
+
+List of marketplace IDs:
+|PFM |CC |
+|--- |---|
+|A2VIGQ35RCS4UG |AE|
+|A39IBJ37TRP1C6 |AU|
+|AMEN7PMS3EDWL |BE|
+|A2Q3Y263D00KWC |BR|
+|A2EUQ1WTGCTBG2 |CA|
+|AAHKV2X7AFYLW |CN|
+|A1PA6795UKMFR9 |DE|
+|ARBP9OOSHTCHU |EG|
+|A1RKKUPIHCS9HS |ES|
+|A13V1IB3VIYZZH |FR|
+|A28R8C7NBKEWEA |IE|
+|A21TJRUUN4KGV |IN|
+|APJ6JRA9NG5V4 |IT|
+|A1VC38T7YXB528 |JP|
+|A1AM78C64UM0Y8 |MX|
+|A1805IZSGTT6HS |NL|
+|A1C3SOZRARQ6R3 |PL|
+|A17E79C6D8DWNP |SA|
+|A2NODRKZP88ZB9 |SE|
+|A19VAU5U5O7RUS |SG|
+|A33AVAJ2PDY3EV |TR|
+|A1F83G8C2ARO7P |UK|
+|ATVPDKIKX0DER |US|
+|AE08WJ6YKNBMC |ZA|
 
 
 ### Credits
-Kudos for the following websites & projects for supplying an endless stream of invaluable input:
+Kudos for the following websites & projects for supplying endless streams of invaluable input:
  * https://www.aftvnews.com
  * https://www.briandorey.com
  * https://fhem.de
