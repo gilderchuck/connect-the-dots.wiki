@@ -13,14 +13,14 @@ Quick lookup table to help with multiple technical identifiers each device type 
 ### Echo smart speakers & audio devices
 |BuildModel/Codename | amznDtid | Model no | FCC ID | DSN prefix | Retail name|Misc|
 |---                 |---       |---       |---     |---         |---         |--- |
-|?/doppler?      |AB72C64C86AW2   |SK705DI |ZWJ-0823        |B0F007  |Echo 1st Gen (2014H2) |90%|
-|?/pancake       |AKNO1N0KSFN8L   |S04WQR  |2ABDW-1229      |G0B0H5  |Echo Dot 1st Gen (2016H1) |90%|
-|AEOBC/biscuit   |A3S5BH2HU6VAYF  |RS03QR  |2AHSE-2045      |G090L9  |Echo Dot 2nd Gen (2016H2) |DSN G090L9:White, G090LF:Black / PCB 30-002148 + 30-002149 / Mediatek MT8163V / linux-3.18.19 / *Biscuit|
+|?/doppler?      |AB72C64C86AW2   |SK705DI |ZWJ-0823        |B0F007  |Echo 1st Gen (2014H2) |MLB 30-000791 + MIC 30-000790 + IOB 30-000785 / 90%|
+|?/pancake       |AKNO1N0KSFN8L   |S04WQR  |2ABDW-1229      |G0B0H5  |Echo Dot 1st Gen (2016H1) |MLB 30-001678 + MIC 30-000790 / 90%|
+|AEOBC/biscuit   |A3S5BH2HU6VAYF  |RS03QR  |2AHSE-2045      |G090L9  |Echo Dot 2nd Gen (2016H2) |DSN G090L9:White, G090LF:Black / MLB 30-002148 + MIC 30-002149 / Mediatek MT8163V / linux-3.18.19 / *Biscuit|
 |?/?             |A38949IHXHRQ5P  |PW3840KL |2AET6-0610     |G0M0HF  |Amazon Tap (2017H1) |90%|
 |AEORD/radar     |A7WXQPH584YP    |XC56PY  |2ALWB-7232      |G2A0RF  |Echo 2nd Gen (2017H2)| MLB 30-002527 + MIC 30-002419 + AMP 30-002657 / DSN G090QU, G090P3|
 |AEOSN/sonar     |A2M35JJZWCQOMZ  |ZE39KL  |2AHUF-6294      |G090NV  |Echo Plus 1st Gen (2017H2)|
-|?/rook          |A10A33FOX2NUBK  |VN94DQ  |2ALBE-0301      |G070RQ  |Echo Spot 1st Gen (2017H2) |DSN G070RR:Black / MLB 30-002804 + MIC ? /Mediatek MT8163V|
-|AEODN/donut     |A32DOYMUN6DTXA  |D9N29T  |2AOAG-3668      |G090U5  |Echo Dot 3rd Gen (2018H2) rev1 |IC:23819-3668 / R:201-180346 / T:D18 0058 201 / MLB 30-003912 / 30-004073 + MIC 30-004047 / Mediatek MT8516BAAA / DSN G090U5:Charcoal, G090U6, G090VC / *DonutCrumpet|
+|?/rook          |A10A33FOX2NUBK  |VN94DQ  |2ALBE-0301      |G070RQ  |Echo Spot 1st Gen (2017H2) |DSN G070RR:Black / MLB 30-002804 + MIC ? / Mediatek MT8163V|
+|AEODN/donut     |A32DOYMUN6DTXA  |D9N29T  |2AOAG-3668      |G090U5  |Echo Dot 3rd Gen (2018H2) rev1 |IC:23819-3668 / R:201-180346 / T:D18 0058 201 / MLB 30-003912 / MLB 30-004073 + MIC 30-004047 / Mediatek MT8516BAAA / DSN G090U5:Charcoal, G090U6, G090VC / *DonutCrumpet|
 |?/lidar         |A18O6U1UQFJ0XK  |L9D29R  |2AOAI-5432      |G2A0U2  |Echo Plus 2nd Gen (2018H2) |DSN G2A0U2:Grey, G2A0WK|
 |?/sapphire      |A27VEYGQBW3YR5  |SXP16E  |2AP68-7277      |G2A0VG  |Echo Link (2018H2) |90%|
 |?/pablo         |A3SSG6GR8UU7SN  |P5B83L  |2AP65-7225      |?       |Echo Sub (2018H2) |IC:24059-7225 / R:201-180503 / T:D18 0111 201 / IFETEL RCPAMP518-1936|
@@ -28,7 +28,7 @@ Quick lookup table to help with multiple technical identifiers each device type 
 |?/kyanite       |A2RU4B77X9R9NZ  |K9Y29E  |2AP67-5926      |G2A0VF  |Echo Link Amp (2019H1)|
 |?/pascal        |A3FX4UWTP28V1P  |R9P2A5  |2AS3Y-6275      |G2A0V7  |Echo 3rd Gen (2019H2) |R:201-190312 / MLB 30-004831? + MIC 30-004455 + AMP 30-004670 / Mediatek MT8516 / linux-4.4.22 / DSN G2A0V7:Sandstone, G2A14Q:Charcoal, G2A14R, G2A17X:TwilightBlue|
 |?/octave        |A3RBAYBE7VM004  |O2T2V3  |2ARGE-6383      |G2A0XL  |Echo Studio (2019H2) rev1 |IC:24393-6383 / PCB 30-004702 + 30-004706 / Charcoal only / linux-4.4.22 / 90%|
-|AEOCP/crumpet   |A1RABVCI4QCIKC  |C78MP8  |2ARIW-2778      |G090XG  |Echo Dot 3rd Gen (2019H2) rev2 |IC:24412-2778 / R:201-190099 / T:D19 0025 201 / MLB 30-004397 + MIC 30-004398 / Mediatek MT8516BAAA / linux-4.4.22 / DSN G090XG, G0911M, G0911W:HeatherGray, G091B0:Plum, G0913G:KidsEditionRainbow, G09174:KidsEditionRainbow, G09175:KidsEditionFrostBlue / *DonutCrumpet|
+|AEOCP/crumpet   |A1RABVCI4QCIKC  |C78MP8  |2ARIW-2778      |G090XG  |Echo Dot 3rd Gen (2019H2) rev2 |IC:24412-2778 / R:201-190099 / T:D19 0025 201 / MLB 30-004397 + MIC 30-004398 / Mediatek MT8516BAAA / linux-4.4.22 / DSN G090XG, G0911M, G0911W:HeatherGray, G091B0:Plum, G0913G:KidsEditionRainbow?, G09174:KidsEditionRainbow, G09175:KidsEditionFrostBlue / *DonutCrumpet|
 |?/doebrite      |A30YDR2MK8HMRV  |36EBT3  |2ASD2-7483      |G09147  |Echo Dot 3rd Gen with Clock (2019H2) |IC:24723-7483 / R:201-190260 / T:D19 0069 201 / MLB 30-004397 + MIC 30-004398 / Mediatek MT8516BAAA / linux-4.4.22 / Sandstone / 90%|
 |?/croissant     |A3VRME03NAXFUB  |C77A68  |2ASD3-7878      |G0014C  |Echo Flex (2019H2) |UK? PCB 30-004914 / Mediatek MT8516BAAA / linux-4.4.22|
 |?/?             |                |RA73E6  |-               |G090VP  |Echo Input Portable (2019H2) |exclusive to India / BIS R-41138762 / PCB 40-AMASPK-MAE2G / KB-6160 / Mediatek MT8516|
@@ -51,9 +51,9 @@ Octave2: Amazon clearly made small changes affecting the radio block when releas
 |---                 |---       |---       |---     |---         |---         |--- |
 |?/knight        |A1NL4BVLQ4L3N3  |MW46WB  |2AETL-0725      |G000MW  |Echo Show 1st Gen (2017H1)|MLB 30-002014 + MIC 30-002018 + PCB 30-002041 / Intel Atom x5-Z8350|
 |?/bishop        |AWZZ5CVHX2CD    |DW84JL  |2ANZL-2474      |G000RA  |Echo Show 2nd Gen (2018H2)|MLB 30-003113 + IOB 30-00?146 / Intel Atom x5-Z8350|
-|?/checkers      |A4ZP7ZC4PI6TO   |H23K37  |2ARIV-2425      |G0911B  |Echo Show 5 1st Gen (2019H1)|
+|?/checkers      |A4ZP7ZC4PI6TO   |H23K37  |2ARIV-2425      |G0911B  |Echo Show 5 1st Gen (2019H1)|MLB 010428600-575-G + MIC 0101HB100-42T-G + IOB 0101H7Y00-42T-G|
 |?/crown         |A1Z88NGR2BK6A2  |C7H6N3  |2ARO5-7879      |G0916D  |Echo Show 8 1st Gen (2019H2) |IC:25185-7879 / R:201-190502 / T:D19 0122 201 / DSN G0916D, G09183:White|
-|?/theia         |AIPK7MM90V7TB   |T4E4AT  |2AUPE-8959      |G0B1GB  |Echo Show 10 3rd Gen (2021H1)|
+|?/theia         |AIPK7MM90V7TB   |T4E4AT  |2AUPE-8959      |G0B1GB  |Echo Show 10 3rd Gen (2021H1)|MLB 30-006916 + IOB 30-006897|
 |AEOCN/cronos    |A1XWJRHALS1REP  |C76N8S  |2AXW2-3476      |G091P3  |Echo Show 5 2nd Gen (2021H1) |IC:26819-3476 / R:201-210013 / T:D21 0005 201 / Anatel 02910-21-01698 / MLB 01042JN00-35K-G + IOB 01042HD00-42T-G + MIC 01042HE00-42T-G / MediaTek MT8163 / DSN G091MK|
 |?/athena        |A15996VY63BQ2D  |A8H3N2  |2AWTZ-8462      |G091GM  |Echo Show 8 2nd Gen (2021H1) |DSN G091GG cert refurb?|
 |AEOHY/hoya      |A1EIANJ7PNB0Q7  |H6Y2A5  |2AXFL-4269      |G001PJ  |Echo Show 15 (2021H2) |IC:26454-4269 / R:201-210271 / MLB 30-006252 / 30-006507 + 30-006477 / FireOS 7|
