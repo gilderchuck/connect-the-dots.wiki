@@ -4,11 +4,12 @@ Quick lookup table to help with multiple technical identifiers each device type 
 
 ### Notes
 * I'm looking for a bigger open-source project willing to adopt this reference page, please reach out of interested.  
+* If you have access to a device that has missing or incorrect info then please open an issue so we can discuss.  
 * 90% in a row means I haven't found more than one source for a piece of information so I have not been able to cross-check it.  
 * Release dates are for the US market, might not be 100% accurate as often they could be pre-ordered earlier.  
 * Please note that a few retail names have changed over time (they seem to be language-specific anyway).  
-* Also found that DSN prefixes don't seem to 100% correlate with device types. (Left at least one example for each anyway.)  
-* (Recently found teardown videos with labels from non-US telco regulator agencies so started to include those as well.)  
+* Also found that DSN prefixes _usually_ correlate with device types/colour variants but that's not _always_ the case.  
+* Amazon started putting certification labels from non-US telco regulator agencies on recent devices. (These seem to be less practical than the FCC ones but might help to determine the type of a device anyway.)  
 
 ### Echo smart speakers & audio devices
 |BuildModel/Codename | amznDtid | Model no | FCC ID | GA | Retail name|Misc|
@@ -16,9 +17,9 @@ Quick lookup table to help with multiple technical identifiers each device type 
 |?/doppler?      |AB72C64C86AW2   |SK705DI |ZWJ-0823        |2014H2 |Echo (1st Gen) |MLB 30-000791 + MIC 30-000790 + IOB 30-000785 / DSN B0F007 / 90%|
 |?/pancake       |AKNO1N0KSFN8L   |S04WQR  |2ABDW-1229      |2016H1 |Echo Dot (1st Gen) |MLB 30-001678 + MIC 30-000790 / DSN G0B0H5 / 90%|
 |AEOBC/biscuit   |A3S5BH2HU6VAYF  |RS03QR  |2AHSE-2045      |2016H2 |Echo Dot 2nd Gen |Mediatek MT8163V / linux-3.18.19 / MLB 30-002148 + MIC 30-002149 / DSN G090L9:White, G090LF:Black / *Biscuit|
-|?/?             |A38949IHXHRQ5P  |PW3840KL|2AET6-0610      |2017H1 |Amazon Tap |DSN G0M0HF / 90%|
+|?/?             |A38949IHXHRQ5P  |PW3840KL|2AET6-0610      |2017H1 |Amazon Tap |Freescale i.MX6SL / MLB 30-001778 / DSN G0M0HF / 90%|
 |AEORD/radar     |A7WXQPH584YP    |XC56PY  |2ALWB-7232      |2017H2 |Echo 2nd Gen |MLB 30-002527 + MIC 30-002419 + AMP 30-002657 / DSN G090P3, G090QU, G2A0RF|
-|AEOSN/sonar     |A2M35JJZWCQOMZ  |ZE39KL  |2AHUF-6294      |2017H2 |Echo Plus (1st Gen) |DSN G090NV |
+|AEOSN/sonar     |A2M35JJZWCQOMZ  |ZE39KL  |2AHUF-6294      |2017H2 |Echo Plus (1st Gen) |Mediatek MT8163V / MLB 30-002508 + MIC 30-002374 / DSN G090NV |
 |?/rook          |A10A33FOX2NUBK  |VN94DQ  |2ALBE-0301      |2017H2 |Echo Spot (1st Gen) |Mediatek MT8163V / MLB 30-002804 + MIC ? / DSN G070RR:Black, G070RQ |
 |AEODN/donut     |A32DOYMUN6DTXA  |D9N29T  |2AOAG-3668      |2018H2 |Echo Dot 3rd Gen (rev1) |Mediatek MT8516BAAA / IC:23819-3668 / R:201-180346 / T:D18 0058 201 / MLB 30-003912 / MLB 30-004073 + MIC 30-004047 / DSN G090U5:Charcoal, G090U6, G090VC / *DonutCrumpet|
 |?/lidar         |A18O6U1UQFJ0XK  |L9D29R  |2AOAI-5432      |2018H2 |Echo Plus 2nd Gen |DSN G2A0U2:Grey, G2A0WK|
@@ -32,8 +33,8 @@ Quick lookup table to help with multiple technical identifiers each device type 
 |?/doebrite      |A30YDR2MK8HMRV  |36EBT3  |2ASD2-7483      |2019H2 |Echo Dot (3rd Gen) with Clock |Mediatek MT8516BAAA / linux-4.4.22 / IC:24723-7483 / R:201-190260 / T:D19 0069 201 / MLB 30-004397 + MIC 30-004398 / DSN G09147:Sandstone / 90%|
 |?/croissant     |A3VRME03NAXFUB  |C77A68  |2ASD3-7878      |2019H2 |Echo Flex |Mediatek MT8516BAAA / linux-4.4.22 / UK? PCB 30-004914 / DSN G0014C|
 |?/?             |                |RA73E6  |-               |2019H2 |Echo Input Portable |Mediatek MT8516 / exclusive to India / BIS R-41138762 / PCB 40-AMASPK-MAE2G / KB-6160 / DSN G090VP|
-|?/laser         |A3RMGO6LYLH7YN  |L4S3RE  |2AVVJ-5273      |2020H2 |Echo 4th Gen |IC:25933-5273 / R:201-200235 / PCB 30-005573 + AMP 30-005565 / DSN G2A1A6:Charcoal, G2A1EF|
-|?/brownie       |A2U21SRK4QGSE1  |B7W64E  |2ALXK-2767      |2020H2 |Echo Dot 4th Gen |Mediatek MT8512BAAV / R:005-102431 / MLB 30-005605 + MIC 30-005669 / DSN G091AA:Charcoal, G091EU|
+|?/laser         |A3RMGO6LYLH7YN  |L4S3RE  |2AVVJ-5273      |2020H2 |Echo 4th Gen |Mediatek MT8512 / IC:25933-5273 / R:201-200235 / MLB 30-005573 + AMP 30-005565 / DSN G2A1A6:Charcoal, G2A1EF|
+|?/brownie       |A2U21SRK4QGSE1  |B7W64E  |2ALXK-2767      |2020H2 |Echo Dot 4th Gen |Mediatek MT8512BAAV / IC:25980-2767 / R:005-102431 / MLB 30-005605 + MIC 30-005669 / DSN G091AA:Charcoal, G091EU, G6G1AA|
 |?/ganache?      |A2H4LV5GIZ1JFT  |B7W644  |2ALXK-2768      |2020H2 |Echo Dot 4th Gen with clock |Mediatek MT8512BAAV / DSN G091ET / 90% |
 |?/cannoli       |A4ZXE0RM7LQ7A   |C2N6L4  |2A4DH-0821      |2022H2 |Echo Dot 5th Gen |Mediatek MT8519BAAV / IC:24273-0821 / R:201-220208 / R-41243728 / MLB 30-007261 + MIC 30-007248 / DSN G0922J, G0922K|
 |?/cheesecake?   |A2DS1Q2TPDJ48U  |C4E8S3  |2A4DH-1115      |2022H2 |Echo Dot 5th Gen with clock |Mediatek MT8519BAAV / IC:24273-1115 / DSN G0922N / 90%|
