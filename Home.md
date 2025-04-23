@@ -14,8 +14,8 @@ Quick lookup table to help with multiple technical identifiers each device type 
 ### Echo smart speakers & audio devices
 |BuildModel/Codename | amznDtid | Model no | FCC ID | GA | Retail name|Misc|
 |---                 |---       |---       |---     |---         |---         |--- |
-|?/doppler?      |AB72C64C86AW2   |SK705DI |ZWJ-0823        |2014H2 |Echo (1st Gen) |MLB 30-000791 + MIC 30-000790 + IOB 30-000785 / DSN B0F007 / 90%|
-|?/pancake       |AKNO1N0KSFN8L   |S04WQR  |2ABDW-1229      |2016H1 |Echo Dot (1st Gen) |MLB 30-001678 + MIC 30-000790 / DSN G0B0H5 / 90%|
+|?/doppler?      |AB72C64C86AW2   |SK705DI |ZWJ-0823        |2014H2 |Echo (1st Gen) |TI DM3725CUS100 / MLB 30-000791 + MIC 30-000790 + IOB 30-000785 / DSN B0F007 / 90%|
+|?/pancake       |AKNO1N0KSFN8L   |S04WQR  |2ABDW-1229      |2016H1 |Echo Dot (1st Gen) |TI DM3725CUS100 / MLB 30-001678 + MIC 30-000790 / DSN G0B0H5 / 90%|
 |AEOBC/biscuit   |A3S5BH2HU6VAYF  |RS03QR  |2AHSE-2045      |2016H2 |Echo Dot 2nd Gen |Mediatek MT8163V / linux-3.18.19 / MLB 30-002148 + MIC 30-002149 / DSN G090L9:White, G090LF:Black / *Biscuit|
 |?/?             |A38949IHXHRQ5P  |PW3840KL|2AET6-0610      |2017H1 |Amazon Tap |Freescale i.MX6SL / MLB 30-001778 / DSN G0M0HF / 90%|
 |AEORD/radar     |A7WXQPH584YP    |XC56PY  |2ALWB-7232      |2017H2 |Echo 2nd Gen |MLB 30-002527 + MIC 30-002419 + AMP 30-002657 / DSN G090P3, G090QU, G2A0RF|
@@ -54,10 +54,10 @@ Octave2: Amazon clearly made small changes affecting the radio block when releas
 |?/bishop        |AWZZ5CVHX2CD    |DW84JL  |2ANZL-2474      |G000RA  |Echo Show 2nd Gen (2018H2)|Intel Atom x5-Z8350 / MLB 30-003113 + IOB 30-003146|
 |?/checkers      |A4ZP7ZC4PI6TO   |H23K37  |2ARIV-2425      |G0911B  |Echo Show 5 1st Gen (2019H1)|MLB 010428600-575-G + MIC 0101HB100-42T-G + IOB 0101H7Y00-42T-G|
 |?/crown         |A1Z88NGR2BK6A2  |C7H6N3  |2ARO5-7879      |G0916D  |Echo Show 8 1st Gen (2019H2) |IC:25185-7879 / R:201-190502 / T:D19 0122 201 / DSN G0916D, G09183:White|
-|?/theia         |AIPK7MM90V7TB   |T4E4AT  |2AUPE-8959      |G0B1GB  |Echo Show 10 3rd Gen (2021H1)|MLB 30-006916 + IOB 30-006897|
+|?/theia         |AIPK7MM90V7TB   |T4E4AT  |2AUPE-8959      |G0B1GB  |Echo Show 10 3rd Gen (2021H1)|Mediatek MT8183V + MT8512BAAV / MLB 30-005521 / MLB 30-006916 + IOB 30-005601 / IOB 30-006897 / IC:25487-8959 / Anatel 09252-20-01698|
 |AEOCN/cronos    |A1XWJRHALS1REP  |C76N8S  |2AXW2-3476      |G091P3  |Echo Show 5 2nd Gen (2021H1) |MediaTek MT8163 / IC:26819-3476 / R:201-210013 / T:D21 0005 201 / Anatel 02910-21-01698 / MLB 01042JN00-35K-G + IOB 01042HD00-42T-G + MIC 01042HE00-42T-G / DSN G091MK|
 |?/athena        |A15996VY63BQ2D  |A8H3N2  |2AWTZ-8462      |G091GM  |Echo Show 8 2nd Gen (2021H1) |DSN G091GG cert refurb?|
-|AEOHY/hoya      |A1EIANJ7PNB0Q7  |H6Y2A5  |2AXFL-4269      |G001PJ  |Echo Show 15 (2021H2) |IC:26454-4269 / R:201-210271 / MLB 30-006252 / 30-006507 + 30-006477 / FireOS 7|
+|AEOHY/hoya      |A1EIANJ7PNB0Q7  |H6Y2A5  |2AXFL-4269      |G001PJ  |Echo Show 15 (2021H2) |Amlogic Pop1 / IC:26454-4269 / R:201-210271 / MLB 30-006252 / 30-006507 + PCB 30-006477 / FireOS 7|
 |?/hypnos        |A11QM4H9HGV71H  |H97N6S  |2A4DH-1022      |G09236  |Echo Show 5 3rd Gen (2023H1) |Mediatek MT8169BV / IC:24273-1022 / Anatel 01339-23-01698 / R: 201-220197 / T: D22 0048 201 / DSN G09236:Charcoal, G09237:GlacierWhite, G09238:CloudBlue / MLB 30-007693 + IOB 30-007393|
 |?/rhodes        |A2UONLFQW0PADH  |R85SD6  |2A8FC-8523      |G092MM  |Echo Show 8 3rd Gen (2023H2) |IC:28953-8523 / R:201-230031 / T:D23 0007 201 / DSN G092MM:Charcoal, G092R4:GlacierWhite|
 |?/galileo       |ADMKNMEVNL158   |G6A87E  |2A8UX-2892      |G092JK  |Echo Hub (2024H1) |Mediatek MT8169 / linux-5.4.86 / IC:29429-2892|
