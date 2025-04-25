@@ -62,7 +62,7 @@ Octave2: Amazon clearly made small changes affecting the radio block when releas
 |AEOAT/athena    |A15996VY63BQ2D  |A8H3N2  |2AWTZ-8462      |G091GM  |Echo Show 8 2nd Gen (2021H1) |Mediatek MT8183 / MLB 30-006125 / DSN G091GG:CertRefurb?|
 |AEOHY/hoya      |A1EIANJ7PNB0Q7  |H6Y2A5  |2AXFL-4269      |G001PJ  |Echo Show 15 (2021H2) |Amlogic POP1-C / IC:26454-4269 / R:201-210271 / MLB 30-006252 / MLB 30-006507 + IOB 30-006477 / FireOS 7|
 |?/hypnos        |A11QM4H9HGV71H  |H97N6S  |2A4DH-1022      |G09236  |Echo Show 5 3rd Gen (2023H1) |Mediatek MT8169BV / IC:24273-1022 / Anatel 01339-23-01698 / R: 201-220197 / T: D22 0048 201 / DSN G09236:Charcoal, G09237:GlacierWhite, G09238:CloudBlue / MLB 30-007693 + IOB 30-007393|
-|?/rhodes        |A2UONLFQW0PADH  |R85SD6  |2A8FC-8523      |G092MM  |Echo Show 8 3rd Gen (2023H2) |MLB 30-007873 / IC:28953-8523 / R:201-230031 / T:D23 0007 201 / DSN G092MM:Charcoal, G092R4:GlacierWhite|
+|?/rhodes        |A2UONLFQW0PADH  |R85SD6  |2A8FC-8523      |G092MM  |Echo Show 8 3rd Gen (2023H2) |Amlogic POP1-R / MLB 30-007873 / IC:28953-8523 / R:201-230031 / T:D23 0007 201 / DSN G092MM:Charcoal, G092R4:GlacierWhite|
 |?/galileo       |ADMKNMEVNL158   |G6A87E  |2A8UX-2892      |G092JK  |Echo Hub (2024H1) |Mediatek MT8169 / linux-5.4.86 / IC:29429-2892|
 |?/cypress       |?               |CP38RE  |2A4DH-3877      |G6G323? |Echo Show 15 2nd Gen (2024H2) |IC:24273-3877 / 90%|
 |?/sycamore      |?               |SY7323  |2A4DH-7323      |G6G3GD  |Echo Show 21 (2024H2) |IC:24273-7323|
@@ -81,19 +81,20 @@ A mostly accurate specification comparison table is on Wikipedia: https://en.wik
 |AFTMM/mantis    |AKPGW064GI9HE   |E9L29Y  |2AQIQ-6247      |G070VM  |Fire TV Stick 4K 1st Gen (2018H2) |Mediatek MT8695|
 |AFTR/raven      |A2JKHJ0PX4J3L3  |A78V3N  |2ASDU-7283      |G0911X  |Fire TV Cube 2nd Gen (2019H2) |Amlogic S922X|
 |AFTSS/sheldon   |A31DTMEEVDDOIV  |S3L46N  |2AUQI-7436      |G071CQ  |Fire TV Stick Lite (2020H2) |Mediatek MT8695D / *StickHD|
-|AFTSSS/sheldon+ |A265XOI9586NML  |S3L46N  |2AUQI-7436      |G071EL  |Fire TV Stick 3rd Gen (2020H2) |Mediatek MT8695D|
+|AFTSSS/sheldonp |A265XOI9586NML  |S3L46N  |2AUQI-7436      |G071EL  |Fire TV Stick 3rd Gen (2020H2) |Mediatek MT8695D / *SheldonPlus|
 |AFTKA/kara      |A3EVMLQTU6WL1W  |K2R2TE  |2AYZN-5272      |G071R2  |Fire TV Stick 4K Max 1st Gen (2021H2) |Mediatek MT8696 / PCB 30-006412|
-|AFTGAZL/gazelle |A1VGB7MHSIEYFK  |GA5Z9L  |2A4DH-3967      |G0723H  |Fire TV Cube 3rd Gen (2022H2) |Amlogic POP1-G / DSN G4N23H|
+|AFTGAZL/gazelle |A1VGB7MHSIEYFK  |GA5Z9L  |2A4DH-3967      |G0723H  |Fire TV Cube 3rd Gen (2022H2) |Amlogic POP1-G / MLB 30-007307 + MIC 30-007306 / DSN G4N23H|
 |AFTKR/karat     |A1WZKXFLI43K86  |K3R6AT  |2A4DH-6387      |G072JM  |Fire TV Stick 4K Max 2nd Gen (2023H2) |Mediatek MT8696T|
 |AFTKM/mantra    |A1Q6UGEXJZWJQ0  |M3N6RA  |2A4DH-6392      |G072JN  |Fire TV Stick 4K 2nd Gen (2023H2) |Mediatek MT8696D / *Mantra|
 |		 |		  |L2593C  |2A4DH-8592	    |G072JM  |Amazon Signage Stick (2024H2) |Mediatek MT8696T|
 
 Dozer: was sold as Fire TV Stick Basic Edition with a non-voice remote CV98LM. (Found no sign whether that had a separate DSN prefix and/or TypeID.)  
 StickHD: in 2024 Amazon changed the retail product name to Fire TV Stick HD, came with an upgraded IR capable remote PA38CA.  
+SheldonPlus: the software loaded on the Stick 3rd Gen had Dolby Audio _decoding_ enabled, apart from that and the different remote it was the same physical device as the Stick Lite.  
 Mantra: software build is common with AFTKR/karat, has a stub version of Ambient Experience installed, which might be managed by TiramisuBootSupport.  
 
 
-### Kindle e-ink readers
+### Single Kindle e-ink reader
 These were not in scope while compiling this table. For specifications see a terrific comparison table here: https://comparisontabl.es/e-readers/  
 Found a list of Kindle device type IDs here: https://github.com/NiLuJe/KindleTool/blob/master/tools/kindle_model_sort.py#L42
 |BuildModel/Codename | amznDtid | Model no | FCC ID | DSN prefix | Retail name|Misc|
