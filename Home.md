@@ -1,15 +1,18 @@
-## Amazon/Lab126 device types - quick reference
-Quick lookup table to help with multiple technical identifiers each device type has.  
+## Quick reference for Amazon (Lab126) device types
+A brief lookup table with labels and other IDs each device type has. Use your browser's Find in Page function.  
+These are purely technical identifiers only, for hackers/researchers. It is meant to be an extension of the great reference tables once hosted on [WikiDevi.com](https://web.archive.org/web/20191003002922/https://wikidevi.com/wiki/Amazon_Echo_Devices)  
+
+* I'm looking for a bigger open-source project willing to adopt this reference page, please reach out of interested. (I can't see yet how the 3 WikiDevi backups will solve the content synchronisation issue.)
+* Contributions are welcome: if you have access to device(s) which have missing or incorrect info then please try editing or open an issue so we can discuss.  
 
 
 ### Notes
-* I'm looking for a bigger open-source project willing to adopt this reference page, please reach out of interested.  
-* If you have access to a device that has missing or incorrect info then please open an issue so we can discuss.  
 * 90% in a row means I haven't found more than one source for a piece of information so I have not been able to cross-check it.  
-* Release dates are for the US market, might not be 100% accurate as often they could be pre-ordered earlier.  
+* GA/release dates are for the US market, might not be 100% accurate as devices could often be pre-ordered/were invite-only earlier.  
 * Please note that a few retail names have changed over time (they seem to be language-specific anyway).  
 * Also found that DSN prefixes _usually_ correlate with device types/colour variants but that's not _always_ the case.  
 * Amazon started putting certification labels from non-US telco regulator agencies on recent devices. (These seem to be less practical than the FCC ones but might help to determine the type of a device anyway.)  
+
 
 ### Echo smart speakers & audio devices
 |BuildModel/Codename | amznDtid | Model no | FCC ID | GA | Retail name|Misc|
@@ -28,7 +31,7 @@ Quick lookup table to help with multiple technical identifiers each device type 
 |AEOCK/cupcake       |A1JJ0KFC4ZPNJ3  |C1125P  |2AP64-2872  |2018H2 |Echo Input |Mediatek MT8516BAAA / linux-4.4.22 / IC:24026-2872 / PCB 30-004100 / DSN G090VP:Black, G090VV:White|
 |?/kyanite       |A2RU4B77X9R9NZ  |K9Y29E  |2AP67-5926      |2019H1 |Echo Link Amp |DSN G2A0VF|
 |?/pascal        |A3FX4UWTP28V1P  |R9P2A5  |2AS3Y-6275      |2019H2 |Echo 3rd Gen |Mediatek MT8516 / linux-4.4.22 / R:201-190312 / MLB 30-004831? + MIC 30-004455 + AMP 30-004670 / DSN G2A0V7:Sandstone, G2A14Q:Charcoal, G2A14R, G2A17X:TwilightBlue|
-|?/octave        |A3RBAYBE7VM004  |O2T2V3  |2ARGE-6383      |2019H2 |Echo Studio (rev1) |linux-4.4.22 / IC:24393-6383 / MLB 30-004702 + MIC 30-004706 + PSU PCB7317 / DSN G2A0XL:Charcoal / 90%|
+|?/octave        |A3RBAYBE7VM004  |O2T2V3  |2ARGE-6383      |2019H2 |Echo Studio (rev1) |linux-4.4.22 / IC:24393-6383 / MLB 30-004702 + MIC 30-004706 + IOB 30-004707 + PSU PCB7317 / DSN G2A0XL:Charcoal / 90%|
 |AEOCP/crumpet   |A1RABVCI4QCIKC  |C78MP8  |2ARIW-2778      |2019H2 |Echo Dot 3rd Gen (rev2) |Mediatek MT8516BAAA / linux-4.4.22 / IC:24412-2778 / R:201-190099 / T:D19 0025 201 / MLB 30-004397 + MIC 30-004398 / DSN G090XG, G0911M, G0911W:HeatherGray, G091B0:Plum, G0913G:KidsEditionRainbow?, G09174:KidsEditionRainbow, G09175:KidsEditionFrostBlue / *DonutCrumpet|
 |?/doebrite      |A30YDR2MK8HMRV  |36EBT3  |2ASD2-7483      |2019H2 |Echo Dot (3rd Gen) with Clock |Mediatek MT8516BAAA / linux-4.4.22 / IC:24723-7483 / R:201-190260 / T:D19 0069 201 / MLB 30-004397 + MIC 30-004398 / DSN G09147:Sandstone / 90%|
 |?/croissant     |A3VRME03NAXFUB  |C77A68  |2ASD3-7878      |2019H2 |Echo Flex |Mediatek MT8516BAAA / linux-4.4.22 / IOB 30-004914 / IC:24722-7878 / DSN G0014C|
@@ -56,10 +59,10 @@ Octave2: Amazon clearly made small changes affecting the radio block when releas
 |?/crown         |A1Z88NGR2BK6A2  |C7H6N3  |2ARO5-7879      |G0916D  |Echo Show 8 1st Gen (2019H2) |IC:25185-7879 / R:201-190502 / T:D19 0122 201 / DSN G0916D, G09183:White|
 |?/theia         |AIPK7MM90V7TB   |T4E4AT  |2AUPE-8959      |G0B1GB  |Echo Show 10 3rd Gen (2021H1)|Mediatek MT8183V + MT8512BAAV / MLB 30-005521 / MLB 30-006916 + IOB 30-005601 / IOB 30-006897 / IC:25487-8959 / Anatel 09252-20-01698|
 |AEOCN/cronos    |A1XWJRHALS1REP  |C76N8S  |2AXW2-3476      |G091P3  |Echo Show 5 2nd Gen (2021H1) |MediaTek MT8163 / IC:26819-3476 / R:201-210013 / T:D21 0005 201 / Anatel 02910-21-01698 / MLB 01042JN00-35K-G + IOB 01042HD00-42T-G + MIC 01042HE00-42T-G / DSN G091MK|
-|?/athena        |A15996VY63BQ2D  |A8H3N2  |2AWTZ-8462      |G091GM  |Echo Show 8 2nd Gen (2021H1) |MLB 30-006125 / DSN G091GG cert refurb?|
-|AEOHY/hoya      |A1EIANJ7PNB0Q7  |H6Y2A5  |2AXFL-4269      |G001PJ  |Echo Show 15 (2021H2) |Amlogic Pop1 / IC:26454-4269 / R:201-210271 / MLB 30-006252 / MLB 30-006507 + IOB 30-006477 / FireOS 7|
+|AEOAT/athena    |A15996VY63BQ2D  |A8H3N2  |2AWTZ-8462      |G091GM  |Echo Show 8 2nd Gen (2021H1) |Mediatek MT8183 / MLB 30-006125 / DSN G091GG:CertRefurb?|
+|AEOHY/hoya      |A1EIANJ7PNB0Q7  |H6Y2A5  |2AXFL-4269      |G001PJ  |Echo Show 15 (2021H2) |Amlogic POP1-C / IC:26454-4269 / R:201-210271 / MLB 30-006252 / MLB 30-006507 + IOB 30-006477 / FireOS 7|
 |?/hypnos        |A11QM4H9HGV71H  |H97N6S  |2A4DH-1022      |G09236  |Echo Show 5 3rd Gen (2023H1) |Mediatek MT8169BV / IC:24273-1022 / Anatel 01339-23-01698 / R: 201-220197 / T: D22 0048 201 / DSN G09236:Charcoal, G09237:GlacierWhite, G09238:CloudBlue / MLB 30-007693 + IOB 30-007393|
-|?/rhodes        |A2UONLFQW0PADH  |R85SD6  |2A8FC-8523      |G092MM  |Echo Show 8 3rd Gen (2023H2) |IC:28953-8523 / R:201-230031 / T:D23 0007 201 / DSN G092MM:Charcoal, G092R4:GlacierWhite|
+|?/rhodes        |A2UONLFQW0PADH  |R85SD6  |2A8FC-8523      |G092MM  |Echo Show 8 3rd Gen (2023H2) |MLB 30-007873 / IC:28953-8523 / R:201-230031 / T:D23 0007 201 / DSN G092MM:Charcoal, G092R4:GlacierWhite|
 |?/galileo       |ADMKNMEVNL158   |G6A87E  |2A8UX-2892      |G092JK  |Echo Hub (2024H1) |Mediatek MT8169 / linux-5.4.86 / IC:29429-2892|
 |?/cypress       |?               |CP38RE  |2A4DH-3877      |G6G323? |Echo Show 15 2nd Gen (2024H2) |IC:24273-3877 / 90%|
 |?/sycamore      |?               |SY7323  |2A4DH-7323      |G6G3GD  |Echo Show 21 (2024H2) |IC:24273-7323|
@@ -79,7 +82,7 @@ A mostly accurate specification comparison table is on Wikipedia: https://en.wik
 |AFTR/raven      |A2JKHJ0PX4J3L3  |A78V3N  |2ASDU-7283      |G0911X  |Fire TV Cube 2nd Gen (2019H2) |Amlogic S922X|
 |AFTSS/sheldon   |A31DTMEEVDDOIV  |S3L46N  |2AUQI-7436      |G071CQ  |Fire TV Stick Lite (2020H2) |Mediatek MT8695D / *StickHD|
 |AFTSSS/sheldon+ |A265XOI9586NML  |S3L46N  |2AUQI-7436      |G071EL  |Fire TV Stick 3rd Gen (2020H2) |Mediatek MT8695D|
-|AFTKA/kara      |A3EVMLQTU6WL1W  |K2R2TE  |2AYZN-5272      |G071R2  |Fire TV Stick 4K Max 1st Gen (2021H2) |Mediatek MT8696|
+|AFTKA/kara      |A3EVMLQTU6WL1W  |K2R2TE  |2AYZN-5272      |G071R2  |Fire TV Stick 4K Max 1st Gen (2021H2) |Mediatek MT8696 / PCB 30-006412|
 |AFTGAZL/gazelle |A1VGB7MHSIEYFK  |GA5Z9L  |2A4DH-3967      |G0723H  |Fire TV Cube 3rd Gen (2022H2) |Amlogic POP1-G / DSN G4N23H|
 |AFTKR/karat     |A1WZKXFLI43K86  |K3R6AT  |2A4DH-6387      |G072JM  |Fire TV Stick 4K Max 2nd Gen (2023H2) |Mediatek MT8696T|
 |AFTKM/mantra    |A1Q6UGEXJZWJQ0  |M3N6RA  |2A4DH-6392      |G072JN  |Fire TV Stick 4K 2nd Gen (2023H2) |Mediatek MT8696D / *Mantra|
@@ -142,7 +145,7 @@ Migu: China exclusive version, same device as the Kindle 8th Gen but runs a diff
 |KFRASWI/raspite	|A17AIVOKIKR4QQ |R24SB8	|2A4DH-2576	|Fire HD 8 (2024, 12th Gen, 2024 release) |Mediatek MT8169A / IC: 24273-2576 / T: 201-240205|
 
 ### Misc IDs
-(Only put these here so I can check newly discovered device type IDs in a single step.)
+(Only put these here so I can confirm newly discovered device type IDs in a single step.)
 
 Commonly misidentified applications:
 |amzDtid | App |
@@ -197,5 +200,5 @@ Kudos for the following websites & projects for supplying endless streams of inv
  * https://www.ifixit.com
  * https://wiki.postmarketos.org
  * https://xdaforums.com
- * the three backups of Wikidevi after its demise: https://deviwiki.com/wiki https://wikidevi.wi-cat.ru https://techinfodepot.shoutwiki.com/wiki
+ * the three backups of WikiDevi.com after its demise: https://deviwiki.com/wiki https://wikidevi.wi-cat.ru https://techinfodepot.shoutwiki.com/wiki
  * various unboxing videos on YouTube & listings on eBay for DSN prefixes & giving hints on FCC IDs
