@@ -15,35 +15,35 @@ These are purely technical identifiers only, for hackers/researchers. It is mean
 
 
 ### Echo smart speakers & audio devices
-|BuildModel/Codename | amznDtid | Model no | FCC ID | GA | Retail name|Misc|
-|---                 |---       |---       |---     |---         |---         |--- |
-|?/doppler?      |AB72C64C86AW2   |SK705DI |ZWJ-0823        |2014H2 |Echo (1st Gen) |TI DM3725CUS100 / MLB 30-000791 + MIC 30-000790 + IOB 30-000785 / DSN B0F007 / 90%|
-|?/pancake       |AKNO1N0KSFN8L   |S04WQR  |2ABDW-1229      |2016H1 |Echo Dot (1st Gen) |TI DM3725CUS100 / MLB 30-001678 + MIC 30-000790 / DSN G0B0H5 / 90%|
-|AEOBC/biscuit   |A3S5BH2HU6VAYF  |RS03QR  |2AHSE-2045      |2016H2 |Echo Dot 2nd Gen |Mediatek MT8163V / linux-3.18.19 / MLB 30-002148 + MIC 30-002149 / DSN G090L9:White, G090LF:Black / *Biscuit|
-|?/?             |A38949IHXHRQ5P  |PW3840KL|2AET6-0610      |2017H1 |Amazon Tap |Freescale i.MX6SL / MLB 30-001778 / DSN G0M0HF / 90%|
-|AEORD/radar     |A7WXQPH584YP    |XC56PY  |2ALWB-7232      |2017H2 |Echo 2nd Gen |MLB 30-002527 + MIC 30-002419 + AMP 30-002657 / DSN G090P3, G090QU, G2A0RF|
-|AEOSN/sonar     |A2M35JJZWCQOMZ  |ZE39KL  |2AHUF-6294      |2017H2 |Echo Plus (1st Gen) |Mediatek MT8163V / MLB 30-002508 + MIC 30-002374 / DSN G090NV |
-|?/rook          |A10A33FOX2NUBK  |VN94DQ  |2ALBE-0301      |2017H2 |Echo Spot (1st Gen) |Mediatek MT8163V / MLB 30-002804 + MIC ? / DSN G070RR:Black, G070RQ |
-|AEODN/donut     |A32DOYMUN6DTXA  |D9N29T  |2AOAG-3668      |2018H2 |Echo Dot 3rd Gen (rev1) |Mediatek MT8516BAAA / IC:23819-3668 / R:201-180346 / T:D18 0058 201 / MLB 30-003912 / MLB 30-004073 + MIC 30-004047 / DSN G090U5:Charcoal, G090U6, G090VC / *DonutCrumpet|
-|?/lidar         |A18O6U1UQFJ0XK  |L9D29R  |2AOAI-5432      |2018H2 |Echo Plus 2nd Gen |DSN G2A0U2:Grey, G2A0WK|
-|?/sapphire      |A27VEYGQBW3YR5  |SXP16E  |2AP68-7277      |2018H2 |Echo Link |DSN G2A0VG / 90%|
-|?/pablo         |A3SSG6GR8UU7SN  |P5B83L  |2AP65-7225      |2018H2 |Echo Sub |IC:24059-7225 / R:201-180503 / T:D18 0111 201 / IFETEL RCPAMP518-1936|
-|AEOCK/cupcake       |A1JJ0KFC4ZPNJ3  |C1125P  |2AP64-2872  |2018H2 |Echo Input |Mediatek MT8516BAAA / linux-4.4.22 / IC:24026-2872 / PCB 30-004100 / DSN G090VP:Black, G090VV:White|
-|?/kyanite       |A2RU4B77X9R9NZ  |K9Y29E  |2AP67-5926      |2019H1 |Echo Link Amp |DSN G2A0VF|
-|?/pascal        |A3FX4UWTP28V1P  |R9P2A5  |2AS3Y-6275      |2019H2 |Echo 3rd Gen |Mediatek MT8516 / linux-4.4.22 / R:201-190312 / MLB 30-004831? + MIC 30-004455 + AMP 30-004670 / DSN G2A0V7:Sandstone, G2A14Q:Charcoal, G2A14R, G2A17X:TwilightBlue|
-|?/octave        |A3RBAYBE7VM004  |O2T2V3  |2ARGE-6383      |2019H2 |Echo Studio (rev1) |linux-4.4.22 / IC:24393-6383 / MLB 30-004702 + MIC 30-004706 + IOB 30-004707 + PSU PCB7317 / DSN G2A0XL:Charcoal / 90%|
-|AEOCP/crumpet   |A1RABVCI4QCIKC  |C78MP8  |2ARIW-2778      |2019H2 |Echo Dot 3rd Gen (rev2) |Mediatek MT8516BAAA / linux-4.4.22 / IC:24412-2778 / R:201-190099 / T:D19 0025 201 / MLB 30-004397 + MIC 30-004398 / DSN G090XG, G0911M, G0911W:HeatherGray, G091B0:Plum, G0913G:KidsEditionRainbow?, G09174:KidsEditionRainbow, G09175:KidsEditionFrostBlue / *DonutCrumpet|
-|?/doebrite      |A30YDR2MK8HMRV  |36EBT3  |2ASD2-7483      |2019H2 |Echo Dot (3rd Gen) with Clock |Mediatek MT8516BAAA / linux-4.4.22 / IC:24723-7483 / R:201-190260 / T:D19 0069 201 / MLB 30-004397 + MIC 30-004398 / DSN G09147:Sandstone / 90%|
-|?/croissant     |A3VRME03NAXFUB  |C77A68  |2ASD3-7878      |2019H2 |Echo Flex |Mediatek MT8516BAAA / linux-4.4.22 / IOB 30-004914 / IC:24722-7878 / DSN G0014C|
-|?/?             |                |RA73E6  |-               |2019H2 |Echo Input Portable |Mediatek MT8516 / exclusive to India / BIS R-41138762 / PCB 40-AMASPK-MAE2G / KB-6160 / DSN G090VP|
-|?/laser         |A3RMGO6LYLH7YN  |L4S3RE  |2AVVJ-5273      |2020H2 |Echo 4th Gen |Mediatek MT8512 / IC:25933-5273 / R:201-200235 / MLB 30-005573 + AMP 30-005565 / DSN G2A1A6:Charcoal, G2A1EF|
-|?/brownie       |A2U21SRK4QGSE1  |B7W64E  |2ALXK-2767      |2020H2 |Echo Dot 4th Gen |Mediatek MT8512BAAV / IC:25980-2767 / R:005-102431 / MLB 30-005605 + MIC 30-005669 / DSN G091AA:Charcoal, G091EU, G6G1AA|
-|?/ganache?      |A2H4LV5GIZ1JFT  |B7W644  |2ALXK-2768      |2020H2 |Echo Dot 4th Gen with clock |Mediatek MT8512BAAV / MLB 30-006095 +  MIC 30-005669 / R:005-102432 / DSN G091ET, G091JJ / 90% |
-|?/cannoli       |A4ZXE0RM7LQ7A   |C2N6L4  |2A4DH-0821      |2022H2 |Echo Dot 5th Gen |Mediatek MT8519BAAV / IC:24273-0821 / R:201-220208 / R-41243728 / MLB 30-007261 + MIC 30-007248 / DSN G0922J, G0922K|
-|?/cheesecake?   |A2DS1Q2TPDJ48U  |C4E8S3  |2A4DH-1115      |2022H2 |Echo Dot 5th Gen with clock |Mediatek MT8519BAAV / IC:24273-1115 / DSN G0922N / 90%|
-|?/octave        |A3RBAYBE7VM004? |O2T2V3  |2ARGE-7432      |2022H2 |Echo Studio (rev2) |HVIN:M4GAL4 / IC:24393-7432 / DSN G2A27K:GlacierWhite / 90% / *Octave2|
-|?/churro        |ASQZWP4GPYUT7   |C2H4R9  |2A4DH-4689      |2023H1 |Echo Pop |Mediatek MT8519AAAV / linux-5.4.86 / MLB 309000143602 + IOB 309000141629 / IC:24273-4689 / R-41246395 / R:201-220546 / T:D22 0136 201 / DSN G0G2DB:Charcoal, G0G2HN:GlacierWhite, G0G2HP:LavenderBloom, G0G3D4:KidsMarvelsAvengers, G8M2HP, G8M2HQ|
-|?/baklava       |A3EH2E0YZ30OD6  |BV84J9  |2A8FA-6743      |2024H1 |Echo Spot (2024 release) |Mediatek MT8519AAAV / linux-5.4.86 / R:201-230240 / MLB 30-008125 + MIC 30-008139 / DSN GN42J2:OceanBlue, GN42ML:Black|
+|BuildModel/Codename | amznDtid | Model no | FCC ID | GA | Retail name|SoC|Misc|
+|---                 |---       |---       |---     |---         |---   |---      |--- |
+|?/doppler?      |AB72C64C86AW2   |SK705DI |ZWJ-0823        |2014H2 |Echo (1st Gen) |TI DM3725CUS100 |MLB 30-000791 + MIC 30-000790 + IOB 30-000785 / DSN B0F007 / 90%|
+|?/pancake       |AKNO1N0KSFN8L   |S04WQR  |2ABDW-1229      |2016H1 |Echo Dot (1st Gen) |TI DM3725CUS100 |MLB 30-001678 + MIC 30-000790 / DSN G0B0H5 / 90%|
+|AEOBC/biscuit   |A3S5BH2HU6VAYF  |RS03QR  |2AHSE-2045      |2016H2 |Echo Dot 2nd Gen |Mediatek MT8163V |linux-3.18.19 / MLB 30-002148 + MIC 30-002149 / DSN G090L9:White, G090LF:Black / *Biscuit|
+|?/?             |A38949IHXHRQ5P  |PW3840KL|2AET6-0610      |2017H1 |Amazon Tap |Freescale i.MX6SL |MLB 30-001778 / DSN G0M0HF / 90%|
+|AEORD/radar     |A7WXQPH584YP    |XC56PY  |2ALWB-7232      |2017H2 |Echo 2nd Gen ||MLB 30-002527 + MIC 30-002419 + AMP 30-002657 / DSN G090P3, G090QU, G2A0RF|
+|AEOSN/sonar     |A2M35JJZWCQOMZ  |ZE39KL  |2AHUF-6294      |2017H2 |Echo Plus (1st Gen) |Mediatek MT8163V |MLB 30-002508 + MIC 30-002374 / DSN G090NV |
+|?/rook          |A10A33FOX2NUBK  |VN94DQ  |2ALBE-0301      |2017H2 |Echo Spot (1st Gen) |Mediatek MT8163V |MLB 30-002804 + MIC ? / DSN G070RR:Black, G070RQ |
+|AEODN/donut     |A32DOYMUN6DTXA  |D9N29T  |2AOAG-3668      |2018H2 |Echo Dot 3rd Gen (rev1) |Mediatek MT8516BAAA |IC:23819-3668 / R:201-180346 / T:D18 0058 201 / MLB 30-003912 / MLB 30-004073 + MIC 30-004047 / DSN G090U5:Charcoal, G090U6, G090VC / *DonutCrumpet|
+|?/lidar         |A18O6U1UQFJ0XK  |L9D29R  |2AOAI-5432      |2018H2 |Echo Plus 2nd Gen ||DSN G2A0U2:Grey, G2A0WK|
+|?/sapphire      |A27VEYGQBW3YR5  |SXP16E  |2AP68-7277      |2018H2 |Echo Link ||DSN G2A0VG / 90%|
+|?/pablo         |A3SSG6GR8UU7SN  |P5B83L  |2AP65-7225      |2018H2 |Echo Sub ||IC:24059-7225 / R:201-180503 / T:D18 0111 201 / IFETEL RCPAMP518-1936|
+|AEOCK/cupcake       |A1JJ0KFC4ZPNJ3  |C1125P  |2AP64-2872  |2018H2 |Echo Input |Mediatek MT8516BAAA |linux-4.4.22 / IC:24026-2872 / PCB 30-004100 / DSN G090VP:Black, G090VV:White|
+|?/kyanite       |A2RU4B77X9R9NZ  |K9Y29E  |2AP67-5926      |2019H1 |Echo Link Amp ||DSN G2A0VF|
+|?/pascal        |A3FX4UWTP28V1P  |R9P2A5  |2AS3Y-6275      |2019H2 |Echo 3rd Gen |Mediatek MT8516 |linux-4.4.22 / R:201-190312 / MLB 30-004831? + MIC 30-004455 + AMP 30-004670 / DSN G2A0V7:Sandstone, G2A14Q:Charcoal, G2A14R, G2A17X:TwilightBlue|
+|?/octave        |A3RBAYBE7VM004  |O2T2V3  |2ARGE-6383      |2019H2 |Echo Studio (rev1) ||linux-4.4.22 / IC:24393-6383 / MLB 30-004702 + MIC 30-004706 + IOB 30-004707 + PSU PCB7317 / DSN G2A0XL:Charcoal / 90%|
+|AEOCP/crumpet   |A1RABVCI4QCIKC  |C78MP8  |2ARIW-2778      |2019H2 |Echo Dot 3rd Gen (rev2) |Mediatek MT8516BAAA |linux-4.4.22 / IC:24412-2778 / R:201-190099 / T:D19 0025 201 / MLB 30-004397 + MIC 30-004398 / DSN G090XG, G0911M, G0911W:HeatherGray, G091B0:Plum, G0913G:KidsEditionRainbow?, G09174:KidsEditionRainbow, G09175:KidsEditionFrostBlue / *DonutCrumpet|
+|?/doebrite      |A30YDR2MK8HMRV  |36EBT3  |2ASD2-7483      |2019H2 |Echo Dot with Clock (3rd Gen) |Mediatek MT8516BAAA |linux-4.4.22 / IC:24723-7483 / R:201-190260 / T:D19 0069 201 / MLB 30-004397 + MIC 30-004398 / DSN G09147:Sandstone / 90%|
+|?/croissant     |A3VRME03NAXFUB  |C77A68  |2ASD3-7878      |2019H2 |Echo Flex |Mediatek MT8516BAAA |linux-4.4.22 / IOB 30-004914 / IC:24722-7878 / DSN G0014C|
+|?/?             |                |RA73E6  |-               |2019H2 |Echo Input Portable |Mediatek MT8516 |exclusive to India / BIS R-41138762 / PCB 40-AMASPK-MAE2G / KB-6160 / DSN G090VP|
+|?/laser         |A3RMGO6LYLH7YN  |L4S3RE  |2AVVJ-5273      |2020H2 |Echo 4th Gen |Mediatek MT8512 |IC:25933-5273 / R:201-200235 / MLB 30-005573 + AMP 30-005565 / DSN G2A1A6:Charcoal, G2A1EF|
+|?/brownie       |A2U21SRK4QGSE1  |B7W64E  |2ALXK-2767      |2020H2 |Echo Dot 4th Gen |Mediatek MT8512BAAV |IC:25980-2767 / R:005-102431 / MLB 30-005605 + MIC 30-005669 / DSN G091AA:Charcoal, G091EU, G6G1AA|
+|?/ganache?      |A2H4LV5GIZ1JFT  |B7W644  |2ALXK-2768      |2020H2 |Echo Dot 4th Gen with clock |Mediatek MT8512BAAV |MLB 30-006095 +  MIC 30-005669 / R:005-102432 / DSN G091ET, G091JJ / 90% |
+|?/cannoli       |A4ZXE0RM7LQ7A   |C2N6L4  |2A4DH-0821      |2022H2 |Echo Dot 5th Gen |Mediatek MT8519BAAV |IC:24273-0821 / R:201-220208 / R-41243728 / MLB 30-007261 + MIC 30-007248 / DSN G0922J, G0922K|
+|?/cheesecake?   |A2DS1Q2TPDJ48U  |C4E8S3  |2A4DH-1115      |2022H2 |Echo Dot 5th Gen with clock |Mediatek MT8519BAAV |IC:24273-1115 / DSN G0922N / 90%|
+|?/octave        |A3RBAYBE7VM004? |O2T2V3  |2ARGE-7432      |2022H2 |Echo Studio (rev2) ||HVIN:M4GAL4 / IC:24393-7432 / DSN G2A27K:GlacierWhite / 90% / *Octave2|
+|?/churro        |ASQZWP4GPYUT7   |C2H4R9  |2A4DH-4689      |2023H1 |Echo Pop |Mediatek MT8519AAAV |linux-5.4.86 / MLB 309000143602 + IOB 309000141629 / IC:24273-4689 / R-41246395 / R:201-220546 / T:D22 0136 201 / DSN G0G2DB:Charcoal, G0G2HN:GlacierWhite, G0G2HP:LavenderBloom, G0G3D4:KidsMarvelsAvengers, G8M2HP, G8M2HQ|
+|?/baklava       |A3EH2E0YZ30OD6  |BV84J9  |2A8FA-6743      |2024H1 |Echo Spot (2024 release) |Mediatek MT8519AAAV |linux-5.4.86 / R:201-230240 / MLB 30-008125 + MIC 30-008139 / DSN GN42J2:OceanBlue, GN42ML:Black|
 
 Biscuit: got renamed to biscuit_puffin with the update to FireOS 6.  
 DonutCrumpet: the 3rd Gen Dot got a silent internal redesign in 2019 - instead of a single eMCP chip in Donut, the new version Crumpet used a separate DRAM and a smaller capacity raw NAND flash for storage, also introduced a new I2C bus to drive the LED panel on the clock version.  
@@ -148,9 +148,8 @@ Migu: China exclusive version, same device as the Kindle 8th Gen but runs a diff
 ### Misc IDs
 (Only put these here so I can confirm newly discovered device type IDs in a single step.)
 
-Commonly misidentified applications:
-|amzDtid | App |
-|---     |---  |
+|amzDtid | App/device | Misc|
+|---     |---  | --- |
 |A1MPSLFC7L5AFK	|Amazon Shopping App for Android|
 |A1DL2DVDQVK3Q	|Amazon Music for Android|
 |A2825NDLA7WDZV	|Amazon Music for iOS|
@@ -159,6 +158,14 @@ Commonly misidentified applications:
 |A3BHV8OQ3W90PJ	|Kindle for Mac|
 |A2XIMM7ACS4GUS	|Kindle for PC|
 |A43PXU4ZN2AL1	|Prime Video for Android|
+|A3F1S88NTZZXS9 |Dash Wand 2nd Gen (2016) |PL46MN / FCC:2AETI-0610 / DSN:G030K5|
+|AKOAGQTKAS9YB  |Echo Connect (2017) |A05B83 / FCC:2ANCL-2539 / DSN:G2T0T0|
+|A303PJF6ISQ7IC |Echo Auto 1st Gen (2018) |BP39CN / FCC:2ALV8-4833 / DSN:G0W0SW|
+|A2OV3VSK41OD7X |Echo Glow (2019) |S7RN5S / FCC:2AROU-7887 / DSN:G07131|
+|A2YE7SXTS3AREZ |Amazon Halo Band (2020) |C9X87E / FCC:2AP7T-3526 / DSN:G0G13P|
+|A2MDL5WTJIU8SZ |Amazon Astro (2021) |V5S83A / FCC:2AVC9-7448|
+|A13W6HQIHKEN3Z |Echo Auto 2nd Gen (2022) |G2R8WD / MT7697HN / SA6272B_MLB + SA6272B_MIC / FCC:2A4DH-9453 / DSN:GCC296|
+
 
 List of marketplace IDs:
 |PFM |CC |
@@ -180,6 +187,7 @@ List of marketplace IDs:
 |A1AM78C64UM0Y8 |MX|
 |A1805IZSGTT6HS |NL|
 |A1C3SOZRARQ6R3 |PL|
+|AD2EMQ3L3PG8S |RU|
 |A17E79C6D8DWNP |SA|
 |A2NODRKZP88ZB9 |SE|
 |A19VAU5U5O7RUS |SG|
