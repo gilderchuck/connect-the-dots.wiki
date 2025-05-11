@@ -57,7 +57,7 @@ Octave2: Amazon clearly made small changes affecting the radio block when releas
 |?/bishop        |AWZZ5CVHX2CD    |DW84JL  |2ANZL-2474 |Echo Show 2nd Gen |Intel Atom x5-Z8350 |2018H2 / MLB 30-003113 + IOB 30-003146 / DSN:G000RA|
 |?/checkers      |A4ZP7ZC4PI6TO   |H23K37  |2ARIV-2425 |Echo Show 5 (1st Gen) ||2019H1 / MLB 010428600-575-G + MIC 0101HB100-42T-G + IOB 0101H7Y00-42T-G / DSN:G0911B|
 |?/crown         |A1Z88NGR2BK6A2  |C7H6N3  |2ARO5-7879 |Echo Show 8 (1st Gen) ||2019H2 / IC:25185-7879 / R:201-190502 / T:D19 0122 201 / DSN G0916D, G09183:White|
-|?/theia         |AIPK7MM90V7TB   |T4E4AT  |2AUPE-8959 |Echo Show 10 3rd Gen|Mediatek MT8183V + MT8512BAAV |2021H1 / MLB 30-005521 / MLB 30-006916 + IOB 30-005601 / IOB 30-006897 / IC:25487-8959 / Anatel 09252-20-01698 / DSN:G0B1GB|
+|?/theia         |AIPK7MM90V7TB   |T4E4AT  |2AUPE-8959 |Echo Show 10 3rd Gen|Mediatek MT8183V + MT8512BAAV |2021H1 / MLB 30-005521 / MLB 30-006916 + IOB 30-005601 / IOB 30-006897 / IC:25487-8959 / R:201-200358 / Anatel 09252-20-01698 / DSN:G0B1GB|
 |AEOCN/cronos    |A1XWJRHALS1REP  |C76N8S  |2AXW2-3476 |Echo Show 5 2nd Gen |MediaTek MT8163 |2021H1 / IC:26819-3476 / R:201-210013 / T:D21 0005 201 / Anatel 02910-21-01698 / MLB 01042JN00-35K-G + IOB 01042HD00-42T-G + MIC 01042HE00-42T-G / DSN G091MK, G091P3|
 |AEOAT/athena    |A15996VY63BQ2D  |A8H3N2  |2AWTZ-8462 |Echo Show 8 2nd Gen |Mediatek MT8183 |2021H1 / MLB 30-006125 / DSN G091GM, G091GG:CertRefurb?|
 |AEOHY/hoya      |A1EIANJ7PNB0Q7  |H6Y2A5  |2AXFL-4269 |Echo Show 15 (1st Gen)|Amlogic POP1-C |2021H2 / IC:26454-4269 / R:201-210271 / MLB 30-006252 / MLB 30-006507 + IOB 30-006477 / FireOS 7 / DSN G001PJ|
@@ -72,17 +72,17 @@ Octave2: Amazon clearly made small changes affecting the radio block when releas
 A mostly accurate specification comparison table is on Wikipedia: https://en.wikipedia.org/wiki/Template:Amazon_Fire_TV_Models
 |BuildModel / Codename | amznDtid | Model no | FCC ID  | Retail name | SoC | Misc |
 |---                   |---       |---       |---      |---          |---  |---   |
-|AFTB/bueller    |A2E0SNTXJVT7WK  |CL1130  |S59-4891   |Fire TV (1st Gen) |Qualcomm APQ8064T |2014H1 / DSN:709003|
-|AFTM/montoya    |ADVBD696BHNV5   |W87CUN  |2ABDU-0509 |Fire TV Stick (1st Gen) |Broadcom BCM28155 |2014H2 / DSN:709405|
-|AFTS/sloane     |A12GXV8XMS007S  |DV83WY  |2ADU5-4902 |Fire TV 2nd Gen |Mediatek MT8173C |2015H2 / DSN:G070GV|
-|AFTT/tank       |A2LWARUGJLBYEW  |LY73PR  |2AE6S-0948 |Fire TV Stick 2nd Gen |Mediatek MT8127D |2016H2 / DSN:G070L8 / *Dozer|
+|AFTB/bueller    |A2E0SNTXJVT7WK  |CL1130  |S59-4891   |Fire TV (1st Gen) |Qualcomm APQ8064T |2014H1 / MLB 30-000772 / DSN:709003|
+|AFTM/montoya    |ADVBD696BHNV5   |W87CUN  |2ABDU-0509 |Fire TV Stick (1st Gen) |Broadcom BCM28155 |2014H2 / MLB 30-001113 / DSN:709405|
+|AFTS/sloane     |A12GXV8XMS007S  |DV83WY  |2ADU5-4902 |Fire TV 2nd Gen |Mediatek MT8173C |2015H2 / MLB 30-001314 / DSN:G070GV|
+|AFTT/tank       |A2LWARUGJLBYEW  |LY73PR  |2AE6S-0948 |Fire TV Stick 2nd Gen |Mediatek MT8127D |2016H2 / MLB 30-002078 / DSN:G070L8 / *Dozer|
 |AFTN/needle     |A2GFL5ZMWNE0PX  |LDC9WZ  |2ALBL-1731 |Fire TV 3rd Gen (Pendant Design) |Amlogic S905Z|2017H2 / DSN:G070NR|
-|AFTA/stark      |A3HF4YRA2L7XGC  |EX69VW  |2AJZB-0308 |Fire TV Cube (1st Gen) |Amlogic S905Z |2018H1 / DSN:G090P0|
-|AFTMM/mantis    |AKPGW064GI9HE   |E9L29Y  |2AQIQ-6247 |Fire TV Stick 4K (1st Gen) |Mediatek MT8695 |2018H2 / DSN:G070VM|
+|AFTA/stark      |A3HF4YRA2L7XGC  |EX69VW  |2AJZB-0308 |Fire TV Cube (1st Gen) |Amlogic S905Z |2018H1 / MLB 30-002759 + MIC 30-002757 / DSN:G090P0|
+|AFTMM/mantis    |AKPGW064GI9HE   |E9L29Y  |2AQIQ-6247 |Fire TV Stick 4K (1st Gen) |Mediatek MT8695 |2018H2 / PCB 30-004045 / DSN:G070VM|
 |AFTR/raven      |A2JKHJ0PX4J3L3  |A78V3N  |2ASDU-7283 |Fire TV Cube 2nd Gen |Amlogic S922X |2019H2 / DSN:G0911X|
-|AFTSS/sheldon   |A31DTMEEVDDOIV  |S3L46N  |2AUQI-7436 |Fire TV Stick Lite |Mediatek MT8695D |2020H2 / DSN:G071CQ / *StickHD|
-|AFTSSS/sheldonp |A265XOI9586NML  |S3L46N  |2AUQI-7436 |Fire TV Stick 3rd Gen |Mediatek MT8695D |2020H2 / DSN:G071EL / *SheldonPlus|
-|AFTKA/kara      |A3EVMLQTU6WL1W  |K2R2TE  |2AYZN-5272 |Fire TV Stick 4K Max (1st Gen) |Mediatek MT8696 |2021H2 / PCB 30-006412 / DSN:G071R2|
+|AFTSS/sheldon   |A31DTMEEVDDOIV  |S3L46N  |2AUQI-7436 |Fire TV Stick Lite |Mediatek MT8695D |2020H2 / MLB 30-005544 / R:201-200233 / Anatel 09253-20-01698 / DSN:G071CQ / *StickHD|
+|AFTSSS/sheldonp |A265XOI9586NML  |S3L46N  |2AUQI-7436 |Fire TV Stick 3rd Gen |Mediatek MT8695D |2020H2 / MLB 30-005544 / R:201-200233 / Anatel 09253-20-01698 / DSN:G071EL / *SheldonPlus|
+|AFTKA/kara      |A3EVMLQTU6WL1W  |K2R2TE  |2AYZN-5272 |Fire TV Stick 4K Max (1st Gen) |Mediatek MT8696 |2021H2 / MLB 30-006412 / DSN:G071R2|
 |AFTGAZL/gazelle |A1VGB7MHSIEYFK  |GA5Z9L  |2A4DH-3967 |Fire TV Cube 3rd Gen |Amlogic POP1-G |2022H2 / MLB 30-007307 + MIC 30-007306 / DSN G0723H, G4N23H|
 |AFTKM/mantra    |A1Q6UGEXJZWJQ0  |M3N6RA  |2A4DH-6392 |Fire TV Stick 4K 2nd Gen |Mediatek MT8696D |2023H2 / DSN:G072JN / *Mantra|
 |AFTKR/karat     |A1WZKXFLI43K86  |K3R6AT  |2A4DH-6387 |Fire TV Stick 4K Max 2nd Gen |Mediatek MT8696T |2023H2 / DSN:G072JM|
@@ -113,7 +113,7 @@ Migu: China exclusive version, same device as the Kindle 8th Gen but runs a diff
 |KFJWA/jem		|		|	|	    |Kindle Fire HD 8.9 WAN (2nd Gen) |TI OMAP4470HS |2012H2|
 |KFJWI/jem		|		|3HT7G  |XSX-1013?  |Kindle Fire HD 8.9 Wi-Fi (2nd Gen) |TI OMAP4470HS |2012H2 / Anatel 00796-13-07031|
 |KFOT/otter2		|		|D01400?|ZEV-1229   |Kindle Fire (2nd Gen) |TI OMAP4430HS |2012H2 / DSN prefix: D026 (Model & FCC ID ZEV-1229 at the back of device)|
-|KFSOWI/soho		|		|P48WVB4|S55-1210   |Kindle Fire HD 7 (3rd Gen) |TI OMAP4470HS |2013H2 / IC: 10908A-1210 / Anatel 02864-13-07031|
+|KFSOWI/soho		|		|P48WVB4|S55-1210   |Kindle Fire HD 7 (3rd Gen) |TI OMAP4470HS |2013H2 / MLB 30-000661 / IC: 10908A-1210 / Anatel 02864-13-07031|
 |KFTHWA/thor		|		|	|	    |Kindle Fire HDX 7 WAN (3rd Gen) |Qualcomm APQ8074 |2013H2|
 |KFTHWI/thor		|A2VZ790DVVI91	|C9R6QM |S2F-8560   |Kindle Fire HDX 7 Wi-Fi (3rd Gen) |Qualcomm APQ8074 |2013H2 / IC: 10888A-8560 / Anatel 03047-13-07031|
 |KFAPWA/apollo		|		|	|	    |Kindle Fire HDX 8.9 WAN (3rd Gen) |Qualcomm APQ8074 |2013H2 / TBD: see if models match specific markets GX034QT => S5R-3490, GL056ZE => S5R-4940, GR043KL => S5R-5580|
@@ -208,6 +208,8 @@ Kudos for the following websites & projects for supplying endless streams of inv
  * https://github.com/tonesto7/echo-speaks
  * https://www.ifixit.com
  * https://wiki.postmarketos.org
+ * https://www.techinsights.com (few mentions of SoC IDs in teardown teasers)
  * https://xdaforums.com
  * the three backups of WikiDevi.com after its demise: https://deviwiki.com/wiki https://wikidevi.wi-cat.ru https://techinfodepot.shoutwiki.com/wiki
  * various unboxing videos on YouTube & listings on eBay for DSN prefixes & giving hints on FCC IDs
+ * finally Amazon, mostly for their developer portal
