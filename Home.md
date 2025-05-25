@@ -2,8 +2,8 @@
 A brief lookup table with labels and other IDs each device type has. Use your browser's Find in Page function.  
 These are purely technical identifiers only, for hackers/researchers. It is meant to be an extension of the great reference tables once hosted on [WikiDevi.com](https://web.archive.org/web/20191003002922/https://wikidevi.com/wiki/Amazon_Echo_Devices)  
 
-* I'm looking for a bigger open-source project willing to adopt this reference page, please reach out of interested. (I can't see yet how the 3 WikiDevi backups will solve the content synchronisation issue.)
-* Contributions are welcome: if you have access to device(s) which have missing or incorrect info then please try editing or open an issue so we can discuss.  
+* I'm looking for a bigger open-source project willing to adopt this reference page, please reach out of interested. (I don't have the time to keep all 3 WikiDevi successors in sync.)
+* Contributions are welcome: if you have access to device(s) which have missing or incorrect info then please open an issue or a discussion topic.  
 
 
 ### Notes
@@ -25,7 +25,7 @@ These are purely technical identifiers only, for hackers/researchers. It is mean
 |AEOSN/sonar     |A2M35JJZWCQOMZ  |ZE39KL  |2AHUF-6294      |Echo Plus (1st Gen) |Mediatek MT8163V |2017H2 / MLB 30-002508 + MIC 30-002374 / DSN G090NV |
 |?/rook          |A10A33FOX2NUBK  |VN94DQ  |2ALBE-0301      |Echo Spot (1st Gen) |Mediatek MT8163V |2017H2 / MLB 30-002804 + MIC ? / DSN G070RR:Black, G070RQ |
 |AEODN/donut     |A32DOYMUN6DTXA  |D9N29T  |2AOAG-3668      |Echo Dot 3rd Gen (rev1) |Mediatek MT8516BAAA |2018H2 / IC:23819-3668 / R:201-180346 / T:D18 0058 201 / MLB 30-003912 / MLB 30-004073 + MIC 30-004047 / DSN G090U5:Charcoal, G090U6, G090VC / *DonutCrumpet|
-|?/lidar         |A18O6U1UQFJ0XK  |L9D29R  |2AOAI-5432      |Echo Plus 2nd Gen ||2018H2 / DSN G2A0U2:Grey, G2A0WK|
+|?/lidar         |A18O6U1UQFJ0XK  |L9D29R  |2AOAI-5432      |Echo Plus 2nd Gen |Mediatek MT8516B|2018H2 / MIC 30-003945 + AMP 30-003941 / DSN G2A0U2:Grey, G2A0WK|
 |?/sapphire      |A27VEYGQBW3YR5  |SXP16E  |2AP68-7277      |Echo Link ||2018H2 / DSN G2A0VG / 90%|
 |?/pablo         |A3SSG6GR8UU7SN  |P5B83L  |2AP65-7225      |Echo Sub ||2018H2 / IC:24059-7225 / R:201-180503 / T:D18 0111 201 / IFETEL RCPAMP518-1936|
 |AEOCK/cupcake       |A1JJ0KFC4ZPNJ3  |C1125P  |2AP64-2872  |Echo Input |Mediatek MT8516BAAA |2018H2 / linux-4.4.22 / IC:24026-2872 / PCB 30-004100 / DSN G090VP:Black, G090VV:White|
@@ -41,7 +41,7 @@ These are purely technical identifiers only, for hackers/researchers. It is mean
 |?/ganache?      |A2H4LV5GIZ1JFT  |B7W644  |2ALXK-2768      |Echo Dot 4th Gen with clock |Mediatek MT8512BAAV |2020H2 / MLB 30-006095 +  MIC 30-005669 / R:005-102432 / DSN G091ET, G091JJ / 90% |
 |?/cannoli       |A4ZXE0RM7LQ7A   |C2N6L4  |2A4DH-0821      |Echo Dot 5th Gen |Mediatek MT8519BAAV |2022H2 / IC:24273-0821 / R:201-220208 / R-41243728 / MLB 30-007261 + MIC 30-007248 / DSN G0922J, G0922K|
 |?/cheesecake?   |A2DS1Q2TPDJ48U  |C4E8S3  |2A4DH-1115      |Echo Dot 5th Gen with clock |Mediatek MT8519BAAV |2022H2 / IC:24273-1115 / DSN G0922N / 90%|
-|?/octave        |A3RBAYBE7VM004? |O2T2V3  |2ARGE-7432      |Echo Studio (rev2) ||2022H2 / HVIN:M4GAL4 / IC:24393-7432 / DSN G2A27K:GlacierWhite / 90% / *Octave2|
+|?/octave        |A3RBAYBE7VM004? |O2T2V3  |2ARGE-7432      |Echo Studio (rev2) |Mediatek MT8516 |2022H2 / HVIN:M4GAL4 / IC:24393-7432 / DSN G2A27K:GlacierWhite / 90% / *Octave2|
 |?/churro        |ASQZWP4GPYUT7   |C2H4R9  |2A4DH-4689      |Echo Pop |Mediatek MT8519AAAV |2023H1 / linux-5.4.86 / MLB 309000143602 + IOB 309000141629 / IC:24273-4689 / R-41246395 / R:201-220546 / T:D22 0136 201 / DSN G0G2DB:Charcoal, G0G2HN:GlacierWhite, G0G2HP:LavenderBloom, G0G3D4:KidsMarvelsAvengers, G8M2HP, G8M2HQ|
 |?/baklava       |A3EH2E0YZ30OD6  |BV84J9  |2A8FA-6743      |Echo Spot (2024 release) |Mediatek MT8519AAAV |2024H1 / linux-5.4.86 / R:201-230240 / MLB 30-008125 + MIC 30-008139 / DSN GN42J2:OceanBlue, GN42ML:Black|
 
