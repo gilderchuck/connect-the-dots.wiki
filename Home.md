@@ -55,8 +55,8 @@ Octave2: Amazon clearly made small changes affecting the radio block when releas
 |---                   |---       |---       |---      |---          |---  |---  |
 |?/knight        |A1NL4BVLQ4L3N3  |MW46WB  |2AETL-0725 |Echo Show (1st Gen) |Intel Atom x5-Z8350 |2017H1 / MLB 30-002014 + MIC 30-002018 + PCB 30-002041 / DSN:G000MW|
 |?/bishop        |AWZZ5CVHX2CD    |DW84JL  |2ANZL-2474 |Echo Show 2nd Gen |Intel Atom x5-Z8350 |2018H2 / MLB 30-003113 + IOB 30-003146 / DSN:G000RA|
-|?/checkers      |A4ZP7ZC4PI6TO   |H23K37  |2ARIV-2425 |Echo Show 5 (1st Gen) ||2019H1 / MLB 010428600-575-G + MIC 0101HB100-42T-G + IOB 0101H7Y00-42T-G / DSN:G0911B|
-|?/crown         |A1Z88NGR2BK6A2  |C7H6N3  |2ARO5-7879 |Echo Show 8 (1st Gen) ||2019H2 / IC:25185-7879 / R:201-190502 / T:D19 0122 201 / DSN G0916D, G09183:White|
+|?/checkers      |A4ZP7ZC4PI6TO   |H23K37  |2ARIV-2425 |Echo Show 5 (1st Gen) |MediaTek MT8163? |2019H1 / MLB 010428600-575-G + MIC 0101HB100-42T-G + IOB 0101H7Y00-42T-G / DSN:G0911B / 90%|
+|?/crown         |A1Z88NGR2BK6A2  |C7H6N3  |2ARO5-7879 |Echo Show 8 (1st Gen) |MediaTek MT8163? |2019H2 / IC:25185-7879 / R:201-190502 / T:D19 0122 201 / DSN G0916D, G09183:White / 90%|
 |?/theia         |AIPK7MM90V7TB   |T4E4AT  |2AUPE-8959 |Echo Show 10 3rd Gen|Mediatek MT8183V + MT8512BAAV |2021H1 / MLB 30-005521 / MLB 30-006916 + IOB 30-005601 / IOB 30-006897 / IC:25487-8959 / R:201-200358 / Anatel 09252-20-01698 / DSN:G0B1GB|
 |AEOCN/cronos    |A1XWJRHALS1REP  |C76N8S  |2AXW2-3476 |Echo Show 5 2nd Gen |MediaTek MT8163 |2021H1 / IC:26819-3476 / R:201-210013 / T:D21 0005 201 / Anatel 02910-21-01698 / MLB 01042JN00-35K-G + IOB 01042HD00-42T-G + MIC 01042HE00-42T-G / DSN G091MK, G091P3|
 |AEOAT/athena    |A15996VY63BQ2D  |A8H3N2  |2AWTZ-8462 |Echo Show 8 2nd Gen |Mediatek MT8183 |2021H1 / MLB 30-006125 / DSN G091GM, G091GG:CertRefurb?|
@@ -132,7 +132,7 @@ Migu: China exclusive version, same device as the Kindle 8th Gen but runs a diff
 |KFSUWI/suez		|A3R9S4ZZECZ6YL |SL056ZE|2AIP5-3975 |Fire HD 10 (7th Gen) |Mediatek MT8173M |2017|
 |KFKAWI/karnak		|A1C66CX2XD756O	|L5S83A |2ANXB-5276 |Fire HD 8 (8th Gen) |Mediatek MT8163V/B |2018 / FireOS7|
 |KFKAWI/kayak		|A3R0CL6IWWD2KR |K29A5E	|2ATNY-8330 |Fire HD 8 (8th Gen) |Mediatek MT8163V/B |2018 / non-retail model leaked via unofficial/second-hand channels, runs FireOS6|
-|KFMUWI/mustang		|A1Q7QCGNMXAKYW	|M8S26G |2AP7S-6784 |Fire 7 (9th Gen) |Mediatek MT8163V/B |2019H1|
+|KFMUWI/mustang		|A1Q7QCGNMXAKYW	|M8S26G |2AP7S-6784 |Fire 7 (9th Gen) |Mediatek MT8163V/B |2019H1 / DSN:G0W0X8|
 |KFMAWI/maverick	|A1ZB65LA390I4K	|M2V3R5 |2AP7R-6245 |Fire HD 10 (9th Gen) |Mediatek MT8183 |2019|
 |KFONWI/onyx		|AVU7CPPF2ZRAS?	|K72LL3 |2ATUQ-6699 |Fire HD 8 (10th Gen) |Mediatek MT8168 |2020 / R:201-190788 / 90%|
 |KFONWI/onyx		|AVU7CPPF2ZRAS	|K72LL4 |2ATUQ-6698 |Fire HD 8 Plus (10th Gen) |Mediatek MT8168 |2020 / R:201-190788|
@@ -150,14 +150,24 @@ Migu: China exclusive version, same device as the Kindle 8th Gen but runs a diff
 
 |amzDtid | App/device | Misc|
 |---     |---  | --- |
-|A1MPSLFC7L5AFK	|Amazon Shopping App for Android|
-|A1DL2DVDQVK3Q	|Amazon Music for Android|
-|A2825NDLA7WDZV	|Amazon Music for iOS|
-|A2CTZ977SKFQZY	|Kindle Cloud Reader|
-|A1FG5NAKX0MRJL	|Kindle for iOS|
-|A3BHV8OQ3W90PJ	|Kindle for Mac|
-|A2XIMM7ACS4GUS	|Kindle for PC|
-|A43PXU4ZN2AL1	|Prime Video for Android|
+|A2TF17PFR55MTB	|Alexa  App for Android |com.amazon.dee.app|
+|A2IVLV5VM2W81	|Alexa App for iOS |com.amazon.echo|
+|A1RTAM01W29CUP |Alexa App for PC |
+|A49INBQ3MUKTV	|Amazon Photos for iOS |com.amazon.CloudDrivePhotos|
+|A1MPSLFC7L5AFK	|Amazon Shopping App for Android|com.amazon.mShop.android.shopping|
+|A287KHUN77EJVL	|AmazonDE Shopping iOS |com.amazon.AmazonDE|
+|A1DL2DVDQVK3Q	|Amazon Music for Android |
+|A2825NDLA7WDZV	|Amazon Music for iOS |
+|A2L44P4OFIRX71	|Goodreads for Android |com.goodreads|
+|A32AOYP37E7LDY	|Goodreads for iOS |com.goodreads.Goodreads|
+|A2CTZ977SKFQZY	|Kindle Cloud Reader |
+|A1FG5NAKX0MRJL	|Kindle for iPad? | 90%|
+|AGZZ1ST63LKBW	|Kindle for iPhone? |com.amazon.Lassen, 90%|
+|A3BHV8OQ3W90PJ	|Kindle for Mac |
+|A2XIMM7ACS4GUS	|Kindle for PC |
+|A43PXU4ZN2AL1	|Prime Video for Android |com.amazon.avod.thirdpartyclient|
+|AK6OCP5ZLUJI1	|Prime Video for iOS |com.amazon.aiv.AIVApp|
+|A3C9PE6TNYLTCH |Echo Multiroom |WHA, WholeHomeAudio|
 |A3F1S88NTZZXS9 |Dash Wand 2nd Gen (2016) |PL46MN / FCC:2AETI-0610 / DSN:G030K5|
 |AKOAGQTKAS9YB  |Echo Connect (2017) |A05B83 / FCC:2ANCL-2539 / DSN:G2T0T0|
 |A303PJF6ISQ7IC |Echo Auto 1st Gen (2018) |BP39CN / FCC:2ALV8-4833 / DSN:G0W0SW|
