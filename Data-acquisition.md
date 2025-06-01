@@ -83,5 +83,6 @@ A more detailed sequence of instructions:
 
 ### Setup mode on Echo speakers
 By pressing the Action/Uber button for 5 seconds most Echo speakers enter Setup Mode accompanied by an orange coloured light ring. While at this mode a few details can be gathered about the device (software version, Wi-Fi MAC address, DSN, device type ID).  
+[This handy script](https://github.com/gilderchuck/ask_echo_oobe_cli) might be used to check these details while connected to the temporary open Wi-Fi network.  
 As this is part of the registration process these details can be read off of even unregistered devices.  
 Speakers which have been setup already exit from this mode automatically after about 10 minutes or after the same button being pressed for 5 seconds again.  
