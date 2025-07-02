@@ -3,7 +3,7 @@ A brief lookup table with labels and other IDs each device type has. Use your br
 These are purely technical identifiers only, for hackers/researchers. It is meant to be an extension of the great reference tables once hosted on [WikiDevi.com](https://web.archive.org/web/20191003002922/https://wikidevi.com/wiki/Amazon_Echo_Devices)  
 
 * I'm looking for a bigger open-source project willing to adopt this reference page, please reach out of interested. (I don't have the time to keep all 3 WikiDevi successors in sync.)
-* Contributions are welcome: if you have access to device(s) which have missing or incorrect info then please open an issue or a discussion topic.  
+* Contributions are welcome: if you have access to device(s) which have missing or incorrect info then please open an issue or a discussion topic. For further info see [here](Data-acquisition).  
 
 
 ### Notes
@@ -23,7 +23,7 @@ These are purely technical identifiers only, for hackers/researchers. It is mean
 |?/?             |A38949IHXHRQ5P  |PW3840KL|2AET6-0610      |Amazon Tap |Freescale i.MX6SL |2017H1 / MLB 30-001778 / DSN G0M0HF / 90%|
 |AEORD/radar     |A7WXQPH584YP    |XC56PY  |2ALWB-7232      |Echo 2nd Gen ||2017H2 / MLB 30-002527 + MIC 30-002419 + AMP 30-002657 / DSN G090P3, G090QU, G2A0RF|
 |AEOSN/sonar     |A2M35JJZWCQOMZ  |ZE39KL  |2AHUF-6294      |Echo Plus (1st Gen) |Mediatek MT8163V |2017H2 / MLB 30-002508 + MIC 30-002374 / DSN G090NV |
-|?/rook          |A10A33FOX2NUBK  |VN94DQ  |2ALBE-0301      |Echo Spot (1st Gen) |Mediatek MT8163V |2017H2 / MLB 30-002804 + MIC ? / DSN G070RR:Black, G070RQ |
+|AEORK/rook      |A10A33FOX2NUBK  |VN94DQ  |2ALBE-0301      |Echo Spot (1st Gen) |Mediatek MT8163V |2017H2 / MLB 30-002804 + MIC ? / DSN G070RR:Black, G070RQ |
 |AEODN/donut     |A32DOYMUN6DTXA  |D9N29T  |2AOAG-3668      |Echo Dot 3rd Gen (rev1) |Mediatek MT8516BAAA |2018H2 / IC:23819-3668 / R:201-180346 / T:D18 0058 201 / MLB 30-003912 / MLB 30-004073 + MIC 30-004047 / DSN G090U5:Charcoal, G090U6, G090VC / *DonutCrumpet|
 |?/lidar         |A18O6U1UQFJ0XK  |L9D29R  |2AOAI-5432      |Echo Plus 2nd Gen |Mediatek MT8516B|2018H2 / MIC 30-003945 + AMP 30-003941 / DSN G2A0U2:Grey, G2A0WK|
 |?/sapphire      |A27VEYGQBW3YR5  |SXP16E  |2AP68-7277      |Echo Link ||2018H2 / DSN G2A0VG / 90%|
@@ -35,7 +35,7 @@ These are purely technical identifiers only, for hackers/researchers. It is mean
 |AEOCP/crumpet   |A1RABVCI4QCIKC  |C78MP8  |2ARIW-2778      |Echo Dot 3rd Gen (rev2) |Mediatek MT8516BAAA |2019H2 / linux-4.4.22 / IC:24412-2778 / R:201-190099 / T:D19 0025 201 / MLB 30-004397 + MIC 30-004398 / DSN G090XG, G0911M, G0911W:HeatherGray, G091B0:Plum, G0913G:KidsEditionRainbow?, G09174:KidsEditionRainbow, G09175:KidsEditionFrostBlue / *DonutCrumpet|
 |?/doebrite      |A30YDR2MK8HMRV  |36EBT3  |2ASD2-7483      |Echo Dot with Clock (3rd Gen) |Mediatek MT8516BAAA |2019H2 / linux-4.4.22 / IC:24723-7483 / R:201-190260 / T:D19 0069 201 / MLB 30-004397 + MIC 30-004398 / DSN G09147:Sandstone / 90%|
 |?/croissant     |A3VRME03NAXFUB  |C77A68  |2ASD3-7878      |Echo Flex |Mediatek MT8516BAAA |2019H2 / linux-4.4.22 / IOB 30-004914 / IC:24722-7878 / DSN G0014C|
-|?/?             |                |RA73E6  |-               |Echo Input Portable |Mediatek MT8516 |2019H2 / BIS R-41138762 / PCB 40-AMASPK-MAE2G / KB-6160 / DSN G090VP / exclusive to India|
+|AEOCK/cupcake   |A1JJ0KFC4ZPNJ3  |RA73E6  |-               |Echo Input Portable |Mediatek MT8516 |2019H2 / BIS R-41138762 / PCB 40-AMASPK-MAE2G / KB-6160 / DSN G090VP / exclusive to India|
 |?/laser         |A3RMGO6LYLH7YN  |L4S3RE  |2AVVJ-5273      |Echo 4th Gen |Mediatek MT8512 |2020H2 / IC:25933-5273 / R:201-200235 / MLB 30-005573 + AMP 30-005565 / DSN G2A1A6:Charcoal, G2A1EF|
 |?/brownie       |A2U21SRK4QGSE1  |B7W64E  |2ALXK-2767      |Echo Dot 4th Gen |Mediatek MT8512BAAV |2020H2 / IC:25980-2767 / R:005-102431 / MLB 30-005605 + MIC 30-005669 / DSN G091AA:Charcoal, G091EU, G6G1AA|
 |?/ganache?      |A2H4LV5GIZ1JFT  |B7W644  |2ALXK-2768      |Echo Dot 4th Gen with clock |Mediatek MT8512BAAV |2020H2 / MLB 30-006095 +  MIC 30-005669 / R:005-102432 / DSN G091ET, G091JJ / 90% |
@@ -61,7 +61,7 @@ Octave2: Amazon clearly made small changes affecting the radio block when releas
 |AEOCN/cronos    |A1XWJRHALS1REP  |C76N8S  |2AXW2-3476 |Echo Show 5 2nd Gen |MediaTek MT8163 |2021H1 / IC:26819-3476 / R:201-210013 / T:D21 0005 201 / Anatel 02910-21-01698 / MLB 01042JN00-35K-G + IOB 01042HD00-42T-G + MIC 01042HE00-42T-G / DSN G091MK, G091P3|
 |AEOAT/athena    |A15996VY63BQ2D  |A8H3N2  |2AWTZ-8462 |Echo Show 8 2nd Gen |Mediatek MT8183 |2021H1 / MLB 30-006125 / DSN G091GM, G091GG:CertRefurb?|
 |AEOHY/hoya      |A1EIANJ7PNB0Q7  |H6Y2A5  |2AXFL-4269 |Echo Show 15 (1st Gen)|Amlogic POP1-C |2021H2 / IC:26454-4269 / R:201-210271 / MLB 30-006252 / MLB 30-006507 + IOB 30-006477 / FireOS 7 / DSN G001PJ|
-|?/hypnos        |A11QM4H9HGV71H  |H97N6S  |2A4DH-1022 |Echo Show 5 3rd Gen |Mediatek MT8169BV |2023H1 / IC:24273-1022 / Anatel 01339-23-01698 / R: 201-220197 / T: D22 0048 201 / DSN G09236:Charcoal, G09237:GlacierWhite, G09238:CloudBlue / MLB 30-007693 + IOB 30-007393|
+|?/hypnos        |A11QM4H9HGV71H  |H97N6S  |2A4DH-1022 |Echo Show 5 3rd Gen |Mediatek MT8169BV |2023H1 / IC:24273-1022 / Anatel 01339-23-01698 / R: 201-220197 / T: D22 0048 201 / MLB 30-007639 / DSN G09236:Charcoal, G09237:GlacierWhite, G09238:CloudBlue / MLB 30-007693 + IOB 30-007393|
 |?/rhodes        |A2UONLFQW0PADH  |R85SD6  |2A8FC-8523 |Echo Show 8 3rd Gen |Amlogic POP1-R |2023H2 / MLB 30-007873 / IC:28953-8523 / R:201-230031 / T:D23 0007 201 / DSN G092MM:Charcoal, G092R4:GlacierWhite|
 |?/galileo       |ADMKNMEVNL158   |G6A87E  |2A8UX-2892 |Echo Hub |Mediatek MT8169 |2024H1 / linux-5.4.86 / IC:29429-2892 / DSN:G092JK|
 |?/cypress       |?               |CP38RE  |2A4DH-3877 |Echo Show 15 2nd Gen ||2024H2 / IC:24273-3877 / DSN:G6G323? / 90%|
@@ -115,7 +115,7 @@ Migu: China exclusive version, same device as the Kindle 8th Gen but runs a diff
 |KFOT/otter2		|		|D01400?|ZEV-1229   |Kindle Fire (2nd Gen) |TI OMAP4430HS |2012H2 / DSN prefix: D026 (Model & FCC ID ZEV-1229 at the back of device)|
 |KFSOWI/soho		|		|P48WVB4|S55-1210   |Kindle Fire HD 7 (3rd Gen) |TI OMAP4470HS |2013H2 / MLB 30-000661 / IC: 10908A-1210 / Anatel 02864-13-07031|
 |KFTHWA/thor		|		|	|	    |Kindle Fire HDX 7 WAN (3rd Gen) |Qualcomm APQ8074 |2013H2|
-|KFTHWI/thor		|A2VZ790DVVI91	|C9R6QM |S2F-8560   |Kindle Fire HDX 7 Wi-Fi (3rd Gen) |Qualcomm APQ8074 |2013H2 / IC: 10888A-8560 / Anatel 03047-13-07031|
+|KFTHWI/thor		|A2VZ790DVVI91K	|C9R6QM |S2F-8560   |Kindle Fire HDX 7 Wi-Fi (3rd Gen) |Qualcomm APQ8074 |2013H2 / IC: 10888A-8560 / Anatel 03047-13-07031|
 |KFAPWA/apollo		|		|	|	    |Kindle Fire HDX 8.9 WAN (3rd Gen) |Qualcomm APQ8074 |2013H2 / TBD: see if models match specific markets GX034QT => S5R-3490, GL056ZE => S5R-4940, GR043KL => S5R-5580|
 |KFAPWI/apollo    	|		|GU045RW|S5R-2670   |Kindle Fire HDX 8.9 Wi-Fi (3rd Gen) |Qualcomm APQ8074 |2013H2|
 |KFSAWA/saturn		|		|       |	    |Fire HDX 8.9 WAN (4th Gen) |Qualcomm MSM8084 |2014H2|
