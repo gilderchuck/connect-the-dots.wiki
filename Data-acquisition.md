@@ -19,7 +19,8 @@ adb shell getprop ro.boot.hardware.sku
 ```
 
 ### Device type ID
-```adb shell getprop ro.product.config.type
+```
+adb shell getprop ro.product.config.type
 adb shell grep . /proc/idme/device_type_id
 # idme print device_type_id
 ```
