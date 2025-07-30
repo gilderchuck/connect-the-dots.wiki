@@ -22,7 +22,7 @@ These are purely technical identifiers only, for hackers/researchers. It is mean
 |AEOBC/biscuit   |A3S5BH2HU6VAYF  |RS03QR  |2AHSE-2045      |Echo Dot 2nd Gen |Mediatek MT8163V |2016H2 / linux-3.18.19 / MLB 30-002148 + MIC 30-002149 / DSN G090L9:White, G090LF:Black / *Biscuit|
 |?/?             |A38949IHXHRQ5P  |PW3840KL|2AET6-0610      |Amazon Tap |Freescale i.MX6SL |2017H1 / MLB 30-001778 / DSN G0M0HF / 90%|
 |AEORD/radar     |A7WXQPH584YP    |XC56PY  |2ALWB-7232      |Echo 2nd Gen ||2017H2 / MLB 30-002527 + MIC 30-002419 + AMP 30-002657 / DSN G090P3, G090QU, G2A0RF|
-|AEOSN/sonar     |A2M35JJZWCQOMZ  |ZE39KL  |2AHUF-6294      |Echo Plus (1st Gen) |Mediatek MT8163V |2017H2 / MLB 30-002508 + MIC 30-002374 / DSN G090NV |
+|AEOSN/sonar     |A2M35JJZWCQOMZ  |ZE39KL  |2AHUF-6294      |Echo Plus (1st Gen) |Mediatek MT8163V |2017H2 / MLB 30-002508 + MIC 30-002374 + AMP 30-002504 / DSN G090NV |
 |AEORK/rook      |A10A33FOX2NUBK  |VN94DQ  |2ALBE-0301      |Echo Spot (1st Gen) |Mediatek MT8163V |2017H2 / MLB 30-002804 + MIC ? / DSN G070RR:Black, G070RQ |
 |AEODN/donut     |A32DOYMUN6DTXA  |D9N29T  |2AOAG-3668      |Echo Dot 3rd Gen (rev1) |Mediatek MT8516BAAA |2018H2 / IC:23819-3668 / R:201-180346 / T:D18 0058 201 / MLB 30-003912 / MLB 30-004073 + MIC 30-004047 / DSN G090U5:Charcoal, G090U6, G090VC / *DonutCrumpet|
 |?/lidar         |A18O6U1UQFJ0XK  |L9D29R  |2AOAI-5432      |Echo Plus 2nd Gen |Mediatek MT8516B|2018H2 / MIC 30-003945 + AMP 30-003941 / DSN G2A0U2:Grey, G2A0WK|
@@ -64,7 +64,7 @@ Octave2: Amazon clearly made small changes affecting the radio block when releas
 |?/hypnos        |A11QM4H9HGV71H  |H97N6S  |2A4DH-1022 |Echo Show 5 3rd Gen |Mediatek MT8169BV |2023H1 / IC:24273-1022 / Anatel 01339-23-01698 / R: 201-220197 / T: D22 0048 201 / MLB 30-007639 / DSN G09236:Charcoal, G09237:GlacierWhite, G09238:CloudBlue / MLB 30-007693 + IOB 30-007393|
 |?/rhodes        |A2UONLFQW0PADH  |R85SD6  |2A8FC-8523 |Echo Show 8 3rd Gen |Amlogic POP1-R |2023H2 / MLB 30-007873 / IC:28953-8523 / R:201-230031 / T:D23 0007 201 / DSN G092MM:Charcoal, G092R4:GlacierWhite|
 |?/galileo       |ADMKNMEVNL158   |G6A87E  |2A8UX-2892 |Echo Hub |Mediatek MT8169 |2024H1 / linux-5.4.86 / IC:29429-2892 / DSN:G092JK|
-|?/cypress       |?               |CP38RE  |2A4DH-3877 |Echo Show 15 2nd Gen ||2024H2 / IC:24273-3877 / DSN:G6G323? / 90%|
+|?/cypress       |AQ24620N8QD5Q   |CP38RE  |2A4DH-3877 |Echo Show 15 2nd Gen ||2024H2 / IC:24273-3877 / DSN:G6G323? / 90%|
 |?/sycamore      |?               |SY7323  |2A4DH-7323 |Echo Show 21 ||2024H2 / IC:24273-7323 / DSN:G6G3GD|
 
 
