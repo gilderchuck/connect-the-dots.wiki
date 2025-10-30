@@ -36,16 +36,16 @@ These are purely technical identifiers only, for hackers/researchers. It is mean
 |?/doebrite      |A30YDR2MK8HMRV  |36EBT3  |2ASD2-7483      |Echo Dot with Clock (3rd Gen) |Mediatek MT8516BAAA |2019H2 / linux-4.4.22 / IC:24723-7483 / R:201-190260 / T:D19 0069 201 / MLB 30-004397 + MIC 30-004398 / DSN G09147:Sandstone / 90%|
 |?/croissant     |A3VRME03NAXFUB  |C77A68  |2ASD3-7878      |Echo Flex |Mediatek MT8516BAAA |2019H2 / linux-4.4.22 / IOB 30-004914 / IC:24722-7878 / DSN G0014C|
 |AEOCK/cupcake   |A1JJ0KFC4ZPNJ3  |RA73E6  |-               |Echo Input Portable |Mediatek MT8516 |2019H2 / BIS R-41138762 / PCB 40-AMASPK-MAE2G / KB-6160 / DSN G090VP / exclusive to India|
-|?/laser         |A3RMGO6LYLH7YN  |L4S3RE  |2AVVJ-5273      |Echo 4th Gen |Mediatek MT8512 |2020H2 / IC:25933-5273 / R:201-200235 / MLB 30-005573 + AMP 30-005565 / DSN G2A1A6:Charcoal, G2A1EF|
+|?/laser         |A3RMGO6LYLH7YN  |L4S3RE  |2AVVJ-5273      |Echo 4th Gen |Mediatek MT8512 (AZ1 NPU)|2020H2 / IC:25933-5273 / R:201-200235 / MLB 30-005573 + AMP 30-005565 / DSN G2A1A6:Charcoal, G2A1EF|
 |?/brownie       |A2U21SRK4QGSE1  |B7W64E  |2ALXK-2767      |Echo Dot 4th Gen |Mediatek MT8512BAAV |2020H2 / IC:25980-2767 / R:005-102431 / MLB 30-005605 + MIC 30-005669 / DSN G091AA:Charcoal, G091EU, G6G1AA|
 |?/ganache?      |A2H4LV5GIZ1JFT  |B7W644  |2ALXK-2768      |Echo Dot 4th Gen with clock |Mediatek MT8512BAAV |2020H2 / MLB 30-006095 +  MIC 30-005669 / R:005-102432 / DSN G091ET, G091JJ / 90% |
-|?/cannoli       |A4ZXE0RM7LQ7A   |C2N6L4  |2A4DH-0821      |Echo Dot 5th Gen |Mediatek MT8519BAAV |2022H2 / IC:24273-0821 / R:201-220208 / R-41243728 / MLB 30-007261 + MIC 30-007248 / DSN G0922J, G0922K|
-|?/cheesecake?   |A2DS1Q2TPDJ48U  |C4E8S3  |2A4DH-1115      |Echo Dot 5th Gen with clock |Mediatek MT8519BAAV |2022H2 / IC:24273-1115 / DSN G0922N / 90%|
+|?/cannoli       |A4ZXE0RM7LQ7A   |C2N6L4  |2A4DH-0821      |Echo Dot 5th Gen |Mediatek MT8519BAAV (AZ2 NPU)|2022H2 / IC:24273-0821 / R:201-220208 / R-41243728 / MLB 30-007261 + MIC 30-007248 / DSN G0922J, G0922K|
+|?/cheesecake?   |A2DS1Q2TPDJ48U  |C4E8S3  |2A4DH-1115      |Echo Dot 5th Gen with clock |Mediatek MT8519BAAV (AZ2 NPU)|2022H2 / IC:24273-1115 / DSN G0922N / 90%|
 |?/octave        |A3RBAYBE7VM004? |O2T2V3  |2ARGE-7432      |Echo Studio (rev2) |Mediatek MT8516 |2022H2 / HVIN:M4GAL4 / IC:24393-7432 / DSN G2A27K:GlacierWhite / 90% / *Octave2|
-|?/churro        |ASQZWP4GPYUT7   |C2H4R9  |2A4DH-4689      |Echo Pop |Mediatek MT8519AAAV |2023H1 / linux-5.4.86 / MLB 309000143602 + IOB 309000141629 / IC:24273-4689 / R-41246395 / R:201-220546 / T:D22 0136 201 / DSN G0G2DB:Charcoal, G0G2HN:GlacierWhite, G0G2HP:LavenderBloom, G0G3D4:KidsMarvelsAvengers, G8M2HP, G8M2HQ|
-|?/baklava       |A3EH2E0YZ30OD6  |BV84J9  |2A8FA-6743      |Echo Spot (2024 release) |Mediatek MT8519AAAV |2024H1 / linux-5.4.86 / R:201-230240 / MLB 30-008125 + MIC 30-008139 / DSN GN42J2:OceanBlue, GN42ML:Black|
-|?               |?               |MA49CA  |2A4DH-4935?     |Echo Dot Max (2025 release) |AZ3 |2025Q4 / 90%|
-|?               |?               |P8Z7MN  |?               |Echo Studio (2025 release) |AZ3 Pro |2025Q4|
+|?/churro        |ASQZWP4GPYUT7   |C2H4R9  |2A4DH-4689      |Echo Pop |Mediatek MT8519AAAV (AZ2 NPU) |2023H1 / linux-5.4.86 / MLB 309000143602 + IOB 309000141629 / IC:24273-4689 / R-41246395 / R:201-220546 / T:D22 0136 201 / DSN G0G2DB:Charcoal, G0G2HN:GlacierWhite, G0G2HP:LavenderBloom, G0G3D4:KidsMarvelsAvengers, G8M2HP, G8M2HQ|
+|?/baklava       |A3EH2E0YZ30OD6  |BV84J9  |2A8FA-6743      |Echo Spot (2024 release) |Mediatek MT8519AAAV (AZ2 NPU)|2024H1 / linux-5.4.86 / R:201-230240 / MLB 30-008125 + MIC 30-008139 / DSN GN42J2:OceanBlue, GN42ML:Black|
+|?               |?               |MA49CA  |2A4DH-4935?     |Echo Dot Max (2025 release) |? (AZ3 NPU)|2025Q4 / R:201-240649 / 90%|
+|?               |A2O2CEO9STBQID  |P8Z7MN  |?               |Echo Studio (2025 release) |? (AZ3 Pro NPU)|2025Q4 / R:201-750145 |
 
 Biscuit: got renamed to biscuit_puffin with the update to FireOS 6.  
 DonutCrumpet: the 3rd Gen Dot got a silent internal redesign in 2019 - instead of a single eMCP chip in Donut, the new version Crumpet used a separate DRAM and a smaller capacity raw NAND flash for storage, also introduced a new I2C bus to drive the LED panel on the clock version.  
@@ -59,17 +59,17 @@ Octave2: Amazon clearly made small changes affecting the radio block when releas
 |AEOBP/bishop    |AWZZ5CVHX2CD    |DW84JL  |2ANZL-2474 |Echo Show 2nd Gen |Intel Atom x5-Z8350 |2018H2 / MLB 30-003113 + IOB 30-003146 / DSN:G000RA|
 |AEOCH/checkers  |A4ZP7ZC4PI6TO   |H23K37  |2ARIV-2425 |Echo Show 5 (1st Gen) |MediaTek MT8163 |2019H1 / MLB 010428600-575-G + MIC 0101HB100-42T-G + IOB 0101H7Y00-42T-G / DSN:G0911B |
 |AEOCW/crown     |A1Z88NGR2BK6A2  |C7H6N3  |2ARO5-7879 |Echo Show 8 (1st Gen) |MediaTek MT8163? |2019H2 / IC:25185-7879 / R:201-190502 / T:D19 0122 201 / DSN G0916D, G09183:White / 90%|
-|AEOTA?/theia    |AIPK7MM90V7TB   |T4E4AT  |2AUPE-8959 |Echo Show 10 3rd Gen|Mediatek MT8183V + MT8512BAAV |2021H1 / MLB 30-005521 / MLB 30-006916 + IOB 30-005601 / IOB 30-006897 / IC:25487-8959 / R:201-200358 / Anatel 09252-20-01698 / DSN:G0B1GB / 90%|
+|AEOTA?/theia    |AIPK7MM90V7TB   |T4E4AT  |2AUPE-8959 |Echo Show 10 3rd Gen|Mediatek MT8183V + MT8512BAAV (AZ1 NPU)|2021H1 / MLB 30-005521 / MLB 30-006916 + IOB 30-005601 / IOB 30-006897 / IC:25487-8959 / R:201-200358 / Anatel 09252-20-01698 / DSN:G0B1GB / 90%|
 |AEOCN/cronos    |A1XWJRHALS1REP  |C76N8S  |2AXW2-3476 |Echo Show 5 2nd Gen |MediaTek MT8163 |2021H1 / IC:26819-3476 / R:201-210013 / T:D21 0005 201 / Anatel 02910-21-01698 / MLB 01042JN00-35K-G + IOB 01042HD00-42T-G + MIC 01042HE00-42T-G / DSN G091MK, G091P3|
 |AEOAT/athena    |A15996VY63BQ2D  |A8H3N2  |2AWTZ-8462 |Echo Show 8 2nd Gen |Mediatek MT8183 |2021H1 / MLB 30-006125 / DSN G091GM, G091GG:CertRefurb?|
-|AEOHY/hoya      |A1EIANJ7PNB0Q7  |H6Y2A5  |2AXFL-4269 |Echo Show 15 (1st Gen)|Amlogic POP1-C |2021H2 / IC:26454-4269 / R:201-210271 / MLB 30-006252 / MLB 30-006507 + IOB 30-006477 / FireOS 7 / DSN G001PJ|
-|AEOHP?/hypnos   |A11QM4H9HGV71H  |H97N6S  |2A4DH-1022 |Echo Show 5 3rd Gen |Mediatek MT8169BV |2023H1 / IC:24273-1022 / Anatel 01339-23-01698 / R: 201-220197 / T: D22 0048 201 / MLB 30-007639 / DSN G09236:Charcoal, G09237:GlacierWhite, G09238:CloudBlue / MLB 30-007693 + IOB 30-007393 / 90%|
-|AEORH/rhodes    |A2UONLFQW0PADH  |R85SD6  |2A8FC-8523 |Echo Show 8 3rd Gen |Amlogic POP1-R |2023H2 / MLB 30-007873 / IC:28953-8523 / R:201-230031 / T:D23 0007 201 / DSN G092MM:Charcoal, G092R4:GlacierWhite|
+|AEOHY/hoya      |A1EIANJ7PNB0Q7  |H6Y2A5  |2AXFL-4269 |Echo Show 15 (1st Gen)|Amlogic POP1-C (AZ2 NPU)|2021H2 / IC:26454-4269 / R:201-210271 / MLB 30-006252 / MLB 30-006507 + IOB 30-006477 / FireOS 7 / DSN G001PJ|
+|AEOHP?/hypnos   |A11QM4H9HGV71H  |H97N6S  |2A4DH-1022 |Echo Show 5 3rd Gen |Mediatek MT8169BV (AZ2 NPU)|2023H1 / IC:24273-1022 / Anatel 01339-23-01698 / R: 201-220197 / T: D22 0048 201 / MLB 30-007639 / DSN G09236:Charcoal, G09237:GlacierWhite, G09238:CloudBlue / MLB 30-007693 + IOB 30-007393 / 90%|
+|AEORH/rhodes    |A2UONLFQW0PADH  |R85SD6  |2A8FC-8523 |Echo Show 8 3rd Gen |Amlogic POP1-R (AZ2 NPU)|2023H2 / MLB 30-007873 / IC:28953-8523 / R:201-230031 / T:D23 0007 201 / DSN G092MM:Charcoal, G092R4:GlacierWhite|
 |?/galileo       |ADMKNMEVNL158   |G6A87E  |2A8UX-2892 |Echo Hub |Mediatek MT8169 |2024H1 / linux-5.4.86 / IC:29429-2892 / DSN:G092JK|
-|?/cypress       |AQ24620N8QD5Q   |CP38RE  |2A4DH-3877 |Echo Show 15 2nd Gen ||2024H2 / IC:24273-3877 / DSN:G6G323? / 90%|
-|?/sycamore      |?               |SY7323  |2A4DH-7323 |Echo Show 21 ||2024H2 / IC:24273-7323 / DSN:G6G3GD|
-|?               |?               |MD6NE4  |2A4DH-6274 |Echo Show 8 (2025 release) |AZ3 Pro |2025Q4|
-|?               |?               |E78T24  |2A4DH-7824 |Echo Show 11 (2025 release) |AZ3 Pro |2025Q4|
+|?/cypress       |AQ24620N8QD5Q   |CP38RE  |2A4DH-3877 |Echo Show 15 2nd Gen |?|2024H2 / IC:24273-3877 / R:201-230607 / DSN:G6G323? / 90%|
+|?/sycamore      |?               |SY7323  |2A4DH-7323 |Echo Show 21 |?|2024H2 / IC:24273-7323 / DSN:G6G3GD|
+|?               |?               |MD6NE4  |2A4DH-6274 |Echo Show 8 (2025 release, 4th Gen) |? (AZ3 Pro NPU)|2025Q4 / R:201-240731|
+|?               |?               |E78T24  |2A4DH-7824 |Echo Show 11 (2025 release) |? (AZ3 Pro NPU)|2025Q4 / R:201-240732|
 
 ### Fire TV streaming devices
 A mostly accurate specification comparison table is on Wikipedia: https://en.wikipedia.org/wiki/Template:Amazon_Fire_TV_Models
@@ -88,7 +88,7 @@ A mostly accurate specification comparison table is on Wikipedia: https://en.wik
 |AFTKA/kara      |A3EVMLQTU6WL1W  |K2R2TE  |2AYZN-5272 |Fire TV Stick 4K Max (1st Gen) |Mediatek MT8696 |2021H2 / MLB 30-006412 / DSN:G071R2|
 |AFTGAZL/gazelle |A1VGB7MHSIEYFK  |GA5Z9L  |2A4DH-3967 |Fire TV Cube 3rd Gen |Amlogic POP1-G |2022H2 / MLB 30-007307 + MIC 30-007306 / DSN G0723H, G4N23H|
 |AFTKM/mantra    |A1Q6UGEXJZWJQ0  |M3N6RA  |2A4DH-6392 |Fire TV Stick 4K 2nd Gen |Mediatek MT8696D |2023H2 / DSN:G072JN / *Mantra|
-|AFTKR/karat     |A1WZKXFLI43K86  |K3R6AT  |2A4DH-6387 |Fire TV Stick 4K Max 2nd Gen |Mediatek MT8696T |2023H2 / DSN:G072JM|
+|AFTKR/karat     |A1WZKXFLI43K86  |K3R6AT  |2A4DH-6387 |Fire TV Stick 4K Max 2nd Gen |Mediatek MT8696T |2023H2 / R:201-230164 / DSN:G072JM|
 |?		 |?		  |L2593C  |2A4DH-8592 |Amazon Signage Stick |Mediatek MT8696T |2024H2 / DSN:G072JM|
 |AFTCA002/?	 |?		  |CL32P4  |2A4DH-3284 |Fire TV Stick 4K Select |Mediatek MT8698MCM |2025Q4|
 
