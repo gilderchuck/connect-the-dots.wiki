@@ -44,11 +44,11 @@ These are purely technical identifiers only, for hackers/researchers. It is mean
 |?/octave        |A3RBAYBE7VM004? |O2T2V3  |2ARGE-7432      |Echo Studio (rev2) |Mediatek MT8516 |2022Q4 / HVIN:M4GAL4 / IC:24393-7432 / DSN G2A27K:GlacierWhite / 90% / *Octave2|
 |?/churro        |ASQZWP4GPYUT7   |C2H4R9  |2A4DH-4689      |Echo Pop |Mediatek MT8519AAAV (AZ2 NPU) |2023Q2 / linux-5.4.86 / MLB 309000143602 + IOB 309000141629 / IC:24273-4689 / R-41246395 / R:201-220546 / T:D22 0136 201 / DSN G0G2DB:Charcoal, G0G2HN:GlacierWhite, G0G2HP:LavenderBloom, G0G3D4:KidsMarvelsAvengers, G8M2HP, G8M2HQ|
 |?/baklava       |A3EH2E0YZ30OD6  |BV84J9  |2A8FA-6743      |Echo Spot (2024 release) |Mediatek MT8519AAAV (AZ2 NPU)|2024Q3 / linux-5.4.86 / R:201-230240 / MLB 30-008125 + MIC 30-008139 / DSN GN42J2:OceanBlue, GN42ML:Black|
-|?               |A1MR3F8QRZNAXI  |MA49CA  |2A4DH-4935?     |Echo Dot Max (2025 release) |? (AZ3 NPU)|2025Q4 / R:201-240649 / 90%|
-|?               |A2O2CEO9STBQID  |P8Z7MN  |?               |Echo Studio (2025 release) |? (AZ3 Pro NPU)|2025Q4 / R:201-750145 |
+|?/macaroon      |A1MR3F8QRZNAXI  |MA49CA  |2A4DH-4935?     |Echo Dot Max (2025 release) |? (AZ3 NPU)|2025Q4 / R:201-240649 / 90%|
+|?/persimmon     |A2O2CEO9STBQID  |P8Z7MN  |?               |Echo Studio (2025 release) |? (AZ3 Pro NPU)|2025Q4 / R:201-750145 |
 
 Biscuit: got renamed to biscuit_puffin with the update to FireOS 6.  
-DonutCrumpet: the 3rd Gen Dot got a silent internal redesign in 2019 - instead of a single eMCP chip in Donut, the new version Crumpet used a separate DRAM and a smaller capacity raw NAND flash for storage, also introduced a new I2C bus to drive the LED panel on the clock version.  
+DonutCrumpet: the 3rd Gen Dot got a silent internal redesign in 2019 - instead of a single eMCP chip in Donut, the new version Crumpet contained separate DRAM and a smaller capacity raw NAND flash for storage, it also introduced a new I2C bus to drive the LED panel on the clock version.  
 Octave2: Amazon clearly made small changes affecting the radio block when releasing the white version as it required the device to be recertified by the FCC.  
 
 
@@ -66,8 +66,8 @@ Octave2: Amazon clearly made small changes affecting the radio block when releas
 |AEOHP?/hypnos   |A11QM4H9HGV71H  |H97N6S  |2A4DH-1022 |Echo Show 5 3rd Gen |Mediatek MT8169BV (AZ2 NPU)|2023Q2 / IC:24273-1022 / Anatel 01339-23-01698 / R: 201-220197 / T: D22 0048 201 / MLB 30-007639 / DSN G09236:Charcoal, G09237:GlacierWhite, G09238:CloudBlue / MLB 30-007693 + IOB 30-007393 / 90%|
 |AEORH/rhodes    |A2UONLFQW0PADH  |R85SD6  |2A8FC-8523 |Echo Show 8 3rd Gen |Amlogic POP1-R (AZ2 NPU)|2023Q4 / MLB 30-007873 / IC:28953-8523 / R:201-230031 / T:D23 0007 201 / DSN G092MM:Charcoal, G092R4:GlacierWhite|
 |?/galileo       |ADMKNMEVNL158   |G6A87E  |2A8UX-2892 |Echo Hub |Mediatek MT8169 |2024Q1 / linux-5.4.86 / IC:29429-2892 / DSN:G092JK|
-|?/cypress       |AQ24620N8QD5Q   |CP38RE  |2A4DH-3877 |Echo Show 15 2nd Gen |?|2024Q4 / IC:24273-3877 / R:201-230607 / DSN:G6G323? / 90%|
-|?/sycamore      |?               |SY7323  |2A4DH-7323 |Echo Show 21 |?|2024Q4 / IC:24273-7323 / DSN:G6G3GD|
+|?/cypress       |AQ24620N8QD5Q   |CP38RE  |2A4DH-3877 |Echo Show 15 2nd Gen |? (AZ2 NPU)|2024Q4 / IC:24273-3877 / R:201-230607 / DSN:G6G323? / 90%|
+|?/sycamore      |?               |SY7323  |2A4DH-7323 |Echo Show 21 |? (AZ2 NPU)|2024Q4 / IC:24273-7323 / DSN:G6G3GD|
 |?               |?               |MD6NE4  |2A4DH-6274 |Echo Show 8 (2025 release, 4th Gen) |? (AZ3 Pro NPU)|2025Q4 / R:201-240731|
 |?               |?               |E78T24  |2A4DH-7824 |Echo Show 11 (2025 release) |? (AZ3 Pro NPU)|2025Q4 / R:201-240732|
 
@@ -90,7 +90,7 @@ A mostly accurate specification comparison table is on Wikipedia: https://en.wik
 |AFTKM/mantra    |A1Q6UGEXJZWJQ0  |M3N6RA  |2A4DH-6392 |Fire TV Stick 4K 2nd Gen |Mediatek MT8696D |2023H2 / DSN:G072JN / *Mantra|
 |AFTKR/karat     |A1WZKXFLI43K86  |K3R6AT  |2A4DH-6387 |Fire TV Stick 4K Max 2nd Gen |Mediatek MT8696T |2023H2 / R:201-230164 / DSN:G072JM|
 |?		 |?		  |L2593C  |2A4DH-8592 |Amazon Signage Stick |Mediatek MT8696T |2024H2 / DSN:G072JM|
-|AFTCA002/?	 |?		  |CL32P4  |2A4DH-3284 |Fire TV Stick 4K Select |Mediatek MT8698MCM |2025Q4|
+|AFTCA002/callie |?		  |CL32P4  |2A4DH-3284 |Fire TV Stick 4K Select |Mediatek MT8698MCM |2025Q4 / KeplerOS aka VegaTvOS|
 
 Dozer: was sold as Fire TV Stick Basic Edition with a non-voice remote CV98LM. (Found no sign whether that had a separate DSN prefix and/or TypeID.)  
 StickHD: in 2024 Amazon changed the retail product name to Fire TV Stick HD, came with an upgraded IR capable remote PA38CA.  
