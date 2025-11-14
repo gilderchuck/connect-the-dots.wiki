@@ -58,7 +58,7 @@ Octave2: Amazon clearly made small changes affecting the radio block when releas
 |AEOKN/knight    |A1NL4BVLQ4L3N3  |MW46WB  |2AETL-0725 |Echo Show (1st Gen) |Intel Atom x5-Z8350 |2017Q2 / MLB 30-002014 + MIC 30-002018 + PCB 30-002041 / DSN:G000MW|
 |AEOBP/bishop    |AWZZ5CVHX2CD    |DW84JL  |2ANZL-2474 |Echo Show 2nd Gen |Intel Atom x5-Z8350 |2018Q4 / MLB 30-003113 + IOB 30-003146 / DSN:G000RA|
 |AEOCH/checkers  |A4ZP7ZC4PI6TO   |H23K37  |2ARIV-2425 |Echo Show 5 (1st Gen) |MediaTek MT8163 |2019Q2 / MLB 010428600-575-G + MIC 0101HB100-42T-G + IOB 0101H7Y00-42T-G / DSN:G0911B |
-|AEOCW/crown     |A1Z88NGR2BK6A2  |C7H6N3  |2ARO5-7879 |Echo Show 8 (1st Gen) |MediaTek MT8163? |2019Q4 / IC:25185-7879 / R:201-190502 / T:D19 0122 201 / DSN G0916D, G09183:White / 90%|
+|AEOCW/crown     |A1Z88NGR2BK6A2  |C7H6N3  |2ARO5-7879 |Echo Show 8 (1st Gen) |MediaTek MT8163? |2019Q4 / IC:25185-7879 / MLB 30-005003 / R:201-190502 / T:D19 0122 201 / DSN G0916D, G09183:White / 90%|
 |AEOTA?/theia    |AIPK7MM90V7TB   |T4E4AT  |2AUPE-8959 |Echo Show 10 3rd Gen|Mediatek MT8183V + MT8512BAAV (AZ1 NPU)|2021Q1 / MLB 30-005521 / MLB 30-006916 + IOB 30-005601 / IOB 30-006897 / IC:25487-8959 / R:201-200358 / Anatel 09252-20-01698 / DSN:G0B1GB / 90%|
 |AEOCN/cronos    |A1XWJRHALS1REP  |C76N8S  |2AXW2-3476 |Echo Show 5 2nd Gen |MediaTek MT8163 |2021Q2 / IC:26819-3476 / R:201-210013 / T:D21 0005 201 / Anatel 02910-21-01698 / MLB 01042JN00-35K-G + IOB 01042HD00-42T-G + MIC 01042HE00-42T-G / DSN G091MK, G091P3|
 |AEOAT/athena    |A15996VY63BQ2D  |A8H3N2  |2AWTZ-8462 |Echo Show 8 2nd Gen |Mediatek MT8183 |2021Q2 / MLB 30-006125 / DSN G091GM, G091GG:CertRefurb?|
@@ -67,9 +67,9 @@ Octave2: Amazon clearly made small changes affecting the radio block when releas
 |AEORH/rhodes    |A2UONLFQW0PADH  |R85SD6  |2A8FC-8523 |Echo Show 8 3rd Gen |Amlogic POP1-R (AZ2 NPU)|2023Q4 / MLB 30-007873 / IC:28953-8523 / R:201-230031 / T:D23 0007 201 / DSN G092MM:Charcoal, G092R4:GlacierWhite|
 |?/galileo       |ADMKNMEVNL158   |G6A87E  |2A8UX-2892 |Echo Hub |Mediatek MT8169 |2024Q1 / linux-5.4.86 / IC:29429-2892 / DSN:G092JK|
 |?/cypress       |AQ24620N8QD5Q   |CP38RE  |2A4DH-3877 |Echo Show 15 2nd Gen |? (AZ2 NPU)|2024Q4 / IC:24273-3877 / R:201-230607 / DSN:G6G323? / 90%|
-|?/sycamore      |?               |SY7323  |2A4DH-7323 |Echo Show 21 |? (AZ2 NPU)|2024Q4 / IC:24273-7323 / DSN:G6G3GD|
+|?/sycamore      |AZANTNEUTYY6L?  |SY7323  |2A4DH-7323 |Echo Show 21 |? (AZ2 NPU)|2024Q4 / IC:24273-7323 / DSN:G6G3GD / 90%|
 |?               |?               |MD6NE4  |2A4DH-6274 |Echo Show 8 (2025 release, 4th Gen) |? (AZ3 Pro NPU)|2025Q4 / R:201-240731|
-|?               |?               |E78T24  |2A4DH-7824 |Echo Show 11 (2025 release) |? (AZ3 Pro NPU)|2025Q4 / R:201-240732|
+|?               |A2LLN0UXRW4N50  |E78T24  |2A4DH-7824 |Echo Show 11 (2025 release) |? (AZ3 Pro NPU)|2025Q4 / R:201-240732|
 
 ### Fire TV streaming devices
 A mostly accurate specification comparison table is on Wikipedia: https://en.wikipedia.org/wiki/Template:Amazon_Fire_TV_Models
