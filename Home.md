@@ -2,16 +2,16 @@
 A brief lookup table with labels and other IDs each device type has. Use your browser's Find in Page function.  
 These are purely technical identifiers only, for hackers/researchers. It is meant to be an extension of the great reference tables once hosted on [WikiDevi.com](https://web.archive.org/web/20191003002922/https://wikidevi.com/wiki/Amazon_Echo_Devices)  
 
-* I'm looking for a bigger open-source project willing to adopt this reference page, please reach out of interested. (I don't have the time to keep all 3 WikiDevi successors in sync.)
+* I'm looking for a bigger open-source project willing to adopt this reference page, please reach out of interested. (I don't have time to keep all 3 WikiDevi successors in sync.)
 * Contributions are welcome: if you have access to device(s) which have missing or incorrect info then please open an issue or a discussion topic. For further info see [here](Data-acquisition).  
 
 
 ### Notes
 * 90% in a row means I haven't found more than one source for a piece of information so I have not been able to cross-check it.  
-* GA/release dates are for the US market, might not be 100% accurate as devices could often be pre-ordered/were invite-only earlier.  
+* GA/release dates are for the US market, might not be 100% accurate as devices can often be pre-ordered/are invite-only initially.  
 * Please note that a few retail names have changed over time (they seem to be language-specific anyway).  
 * Also found that DSN prefixes _usually_ correlate with device types/colour variants but that's not _always_ the case.  
-* Amazon started putting certification labels from non-US telco regulator agencies on recent devices. (These seem to be less practical than the FCC ones but might help to determine the type of a device anyway.)  
+* Amazon started putting certification labels from non-US telco regulator agencies on recent devices. These seem to be less practical than the FCC ones but can help to determine the device type anyway.  
 
 
 ### Echo smart speakers & audio devices
@@ -21,15 +21,15 @@ These are purely technical identifiers only, for hackers/researchers. It is mean
 |?/pancake       |AKNO1N0KSFN8L   |S04WQR  |2ABDW-1229      |Echo Dot (1st Gen) |TI DM3725CUS100 |2016Q1 / MLB 30-001678 + MIC 30-000790 / DSN G0B0H5 / 90%|
 |AEOBC/biscuit   |A3S5BH2HU6VAYF  |RS03QR  |2AHSE-2045      |Echo Dot 2nd Gen |Mediatek MT8163V |2016Q4 / linux-3.18.19 / MLB 30-002148 + MIC 30-002149 / DSN G090L9:White, G090LF:Black / *Biscuit|
 |?/?             |A38949IHXHRQ5P  |PW3840KL|2AET6-0610      |Amazon Tap |Freescale i.MX6SL |2017Q2 / MLB 30-001778 / DSN G0M0HF / 90%|
-|AEORD/radar     |A7WXQPH584YP    |XC56PY  |2ALWB-7232      |Echo 2nd Gen |?|2017Q4 / MLB 30-002527 + MIC 30-002419 + AMP 30-002657 / DSN G090P3, G090QU, G2A0RF|
+|AEORD/radar     |A7WXQPH584YP    |XC56PY  |2ALWB-7232      |Echo 2nd Gen |Mediatek MT8163V |2017Q4 / MLB 30-002527 + MIC 30-002419 + AMP 30-002657 / DSN G090P3, G090QU, G2A0RF|
 |AEOSN/sonar     |A2M35JJZWCQOMZ  |ZE39KL  |2AHUF-6294      |Echo Plus (1st Gen) |Mediatek MT8163V |2017Q4 / MLB 30-002508 + MIC 30-002374 + AMP 30-002504 / DSN G090NV |
 |AEORK/rook      |A10A33FOX2NUBK  |VN94DQ  |2ALBE-0301      |Echo Spot (1st Gen) |Mediatek MT8163V |2017Q4 / MLB 30-002804 + MIC ? / DSN G070RR:Black, G070RQ |
 |AEODN/donut     |A32DOYMUN6DTXA  |D9N29T  |2AOAG-3668      |Echo Dot 3rd Gen (rev1) |Mediatek MT8516BAAA |2018Q4 / IC:23819-3668 / R:201-180346 / T:D18 0058 201 / MLB 30-003912 / MLB 30-004073 + MIC 30-004047 / DSN G090U5:Charcoal, G090U6, G090VC / *DonutCrumpet|
 |?/lidar         |A18O6U1UQFJ0XK  |L9D29R  |2AOAI-5432      |Echo Plus 2nd Gen |Mediatek MT8516B|2018Q4 / MIC 30-003945 + AMP 30-003941 / DSN G2A0U2:Grey, G2A0WK|
-|?/sapphire      |A27VEYGQBW3YR5  |SXP16E  |2AP68-7277      |Echo Link ||2018H2 / DSN G2A0VG / 90%|
-|?/pablo         |A3SSG6GR8UU7SN  |P5B83L  |2AP65-7225      |Echo Sub ||2018H2 / IC:24059-7225 / R:201-180503 / T:D18 0111 201 / IFETEL RCPAMP518-1936|
+|?/sapphire      |A27VEYGQBW3YR5  |SXP16E  |2AP68-7277      |Echo Link |Mediatek MT8516B |2018H2 / DSN G2A0VG / 90%|
+|?/pablo         |A3SSG6GR8UU7SN  |P5B83L  |2AP65-7225      |Echo Sub |Mediatek MT8516B |2018H2 / IC:24059-7225 / R:201-180503 / T:D18 0111 201 / IFETEL RCPAMP518-1936|
 |AEOCK/cupcake       |A1JJ0KFC4ZPNJ3  |C1125P  |2AP64-2872  |Echo Input |Mediatek MT8516BAAA |2018Q4 / linux-4.4.22 / IC:24026-2872 / MLB 30-004100 / DSN G090VP:Black, G090VV:White|
-|?/kyanite       |A2RU4B77X9R9NZ  |K9Y29E  |2AP67-5926      |Echo Link Amp ||2019H1 / DSN G2A0VF|
+|?/kyanite       |A2RU4B77X9R9NZ  |K9Y29E  |2AP67-5926      |Echo Link Amp |Mediatek MT8516B |2019H1 / DSN G2A0VF|
 |?/pascal        |A3FX4UWTP28V1P  |R9P2A5  |2AS3Y-6275      |Echo 3rd Gen |Mediatek MT8516 |2019Q4 / linux-4.4.22 / R:201-190312 / MLB 30-004831? + MIC 30-004455 + AMP 30-004670 / DSN G2A0V7:Sandstone, G2A14Q:Charcoal, G2A14R, G2A17X:TwilightBlue|
 |?/octave        |A3RBAYBE7VM004  |O2T2V3  |2ARGE-6383      |Echo Studio (rev1) ||2019Q4 / linux-4.4.22 / IC:24393-6383 / MLB 30-004702 + MIC 30-004706 + IOB 30-004707 + PSU PCB7317 / DSN G2A0XL:Charcoal / 90%|
 |AEOCP/crumpet   |A1RABVCI4QCIKC  |C78MP8  |2ARIW-2778      |Echo Dot 3rd Gen (rev2) |Mediatek MT8516BAAA |2019Q4 / linux-4.4.22 / IC:24412-2778 / R:201-190099 / T:D19 0025 201 / MLB 30-004397 + MIC 30-004398 / DSN G090XG, G0911M, G0911W:HeatherGray, G091B0:Plum, G0913G:KidsEditionRainbow?, G09174:KidsEditionRainbow, G09175:KidsEditionFrostBlue / *DonutCrumpet|
@@ -43,9 +43,9 @@ These are purely technical identifiers only, for hackers/researchers. It is mean
 |?/cheesecake?   |A2DS1Q2TPDJ48U  |C4E8S3  |2A4DH-1115      |Echo Dot 5th Gen with clock |Mediatek MT8519BAAV (AZ2 NPU)|2022Q4 / IC:24273-1115 / DSN G0922N / 90%|
 |?/octave        |A3RBAYBE7VM004? |O2T2V3  |2ARGE-7432      |Echo Studio (rev2) |Mediatek MT8516 |2022Q4 / HVIN:M4GAL4 / IC:24393-7432 / DSN G2A27K:GlacierWhite / 90% / *Octave2|
 |?/churro        |ASQZWP4GPYUT7   |C2H4R9  |2A4DH-4689      |Echo Pop |Mediatek MT8519AAAV (AZ2 NPU) |2023Q2 / linux-5.4.86 / MLB 309000143602 + IOB 309000141629 / IC:24273-4689 / R-41246395 / R:201-220546 / T:D22 0136 201 / DSN G0G2DB:Charcoal, G0G2HN:GlacierWhite, G0G2HP:LavenderBloom, G0G3D4:KidsMarvelsAvengers, G8M2HP, G8M2HQ|
-|?/baklava       |A3EH2E0YZ30OD6  |BV84J9  |2A8FA-6743      |Echo Spot (2024 release, 2nd Gen) |Mediatek MT8519AAAV (AZ2 NPU)|2024Q3 / linux-5.4.86 / R:201-230240 / MLB 30-008125 + MIC 30-008139 / DSN GN42J2:OceanBlue, GN42ML:Black|
-|?/macaroon      |A1MR3F8QRZNAXI  |MA49CA  |2A4DH-4935      |Echo Dot Max (2025 release) |? (AZ3 NPU)|2025Q4 / R:201-240649|
-|?/persimmon     |A2O2CEO9STBQID  |P8Z7MN  |2BFXH-1523      |Echo Studio (2025 release, 2nd Gen) |? (AZ3 Pro NPU)|2025Q4 / R:201-750145 |
+|?/baklava       |A3EH2E0YZ30OD6  |BV84J9  |2A8FA-6743      |Echo Spot (2024 release, 2nd Gen) |Mediatek MT8519AAAV (AZ2 NPU)|2024Q3 / linux-5.4.86 / R:201-230240 / MLB 30-008125 + MIC 30-008139 / KeplerOS / DSN GN42J2:OceanBlue, GN42ML:Black|
+|?/macaroon      |A1MR3F8QRZNAXI  |MA49CA  |2A4DH-4935      |Echo Dot Max (2025 release) |Amazon Azma11? (AZ3 NPU)|2025Q4 / R:201-240649 / 90%|
+|?/persimmon     |A2O2CEO9STBQID  |P8Z7MN  |2BFXH-1523      |Echo Studio (2025 release, 2nd Gen) |Amazon Azma15? (AZ3 Pro NPU)|2025Q4 / R:201-750145 / 90%|
 
 Biscuit: got renamed to biscuit_puffin with the update to FireOS 6.  
 DonutCrumpet: the 3rd Gen Dot got a silent internal redesign in 2019 - instead of a single eMCP chip in Donut, the new version Crumpet contained separate DRAM and a smaller capacity raw NAND flash for storage, it also introduced a new I2C bus to drive the LED panel on the clock version.  
@@ -63,13 +63,13 @@ Octave2: Amazon clearly made small changes affecting the radio block when releas
 |AEOCN/cronos    |A1XWJRHALS1REP  |C76N8S  |2AXW2-3476 |Echo Show 5 2nd Gen |MediaTek MT8163 |2021Q2 / IC:26819-3476 / R:201-210013 / T:D21 0005 201 / Anatel 02910-21-01698 / MLB 01042JN00-35K-G + IOB 01042HD00-42T-G + MIC 01042HE00-42T-G / DSN G091MK, G091P3|
 |AEOAT/athena    |A15996VY63BQ2D  |A8H3N2  |2AWTZ-8462 |Echo Show 8 2nd Gen |Mediatek MT8183 |2021Q2 / MLB 30-006125 / DSN G091GM, G091GG:CertRefurb?|
 |AEOHY/hoya      |A1EIANJ7PNB0Q7  |H6Y2A5  |2AXFL-4269 |Echo Show 15 (1st Gen)|Amlogic POP1-C (AZ2 NPU)|2021Q3 / IC:26454-4269 / R:201-210271 / MLB 30-006252 / MLB 30-006507 + IOB 30-006477 / FireOS 7 / DSN G001PJ|
-|AEOHP?/hypnos   |A11QM4H9HGV71H  |H97N6S  |2A4DH-1022 |Echo Show 5 3rd Gen |Mediatek MT8169BV (AZ2 NPU)|2023Q2 / IC:24273-1022 / Anatel 01339-23-01698 / R: 201-220197 / T: D22 0048 201 / MLB 30-007639 / DSN G09236:Charcoal, G09237:GlacierWhite, G09238:CloudBlue / MLB 30-007693 + IOB 30-007393 / 90%|
+|AEOHP?/hypnos   |A11QM4H9HGV71H  |H97N6S  |2A4DH-1022 |Echo Show 5 3rd Gen |Mediatek MT8169BV (AZ2 NPU)|2023Q2 / IC:24273-1022 / Anatel 01339-23-01698 / R: 201-220197 / T: D22 0048 201 / MLB 30-007639 / MLB 30-007693 + IOB 30-007393 / KeplerOS / DSN G09236:Charcoal, G09237:GlacierWhite, G09238:CloudBlue / 90%|
 |AEORH/rhodes    |A2UONLFQW0PADH  |R85SD6  |2A8FC-8523 |Echo Show 8 3rd Gen |Amlogic POP1-R (AZ2 NPU)|2023Q4 / MLB 30-007873 / IC:28953-8523 / R:201-230031 / T:D23 0007 201 / DSN G092MM:Charcoal, G092R4:GlacierWhite|
-|?/galileo       |ADMKNMEVNL158   |G6A87E  |2A8UX-2892 |Echo Hub |Mediatek MT8169 |2024Q1 / linux-5.4.86 / IC:29429-2892 / DSN:G092JK|
+|?/galileo       |ADMKNMEVNL158   |G6A87E  |2A8UX-2892 |Echo Hub |Mediatek MT8169 |2024Q1 / linux-5.4.86 / IC:29429-2892 / KeplerOS / DSN:G092JK|
 |AEOCY/cypress   |AQ24620N8QD5Q   |CP38RE  |2A4DH-3877 |Echo Show 15 2nd Gen |Amlogic POP1-C (AZ2 NPU)|2024Q4 / IC:24273-3877 / R:201-230607 / DSN:G6G323? / 90%|
 |AEOSY/sycamore  |AZANTNEUTYY6L?  |SY7323  |2A4DH-7323 |Echo Show 21 |Amlogic POP1-C (AZ2 NPU)|2024Q4 / IC:24273-7323 / DSN:G6G3GD / 90%|
-|?/madeleine     |?               |MD6NE4  |2A4DH-6274 |Echo Show 8 (2025 release, 4th Gen) |? (AZ3 Pro NPU)|2025Q4 / R:201-240731|
-|?/electra       |A2LLN0UXRW4N50  |E78T24  |2A4DH-7824 |Echo Show 11 (2025 release) |? (AZ3 Pro NPU)|2025Q4 / R:201-240732|
+|?/madeleine     |?               |MD6NE4  |2A4DH-6274 |Echo Show 8 (2025 release, 4th Gen) |Amazon Azma15? (AZ3 Pro NPU)|2025Q4 / R:201-240731 / 90%|
+|?/electra       |A2LLN0UXRW4N50  |E78T24  |2A4DH-7824 |Echo Show 11 (2025 release) |Amazon Azma15? (AZ3 Pro NPU)|2025Q4 / R:201-240732 / 90%|
 
 ### Fire TV streaming devices
 A mostly accurate specification comparison table is on Wikipedia: https://en.wikipedia.org/wiki/Template:Amazon_Fire_TV_Models
@@ -93,10 +93,10 @@ A mostly accurate specification comparison table is on Wikipedia: https://en.wik
 |AFTCA002/callie |?		  |CL32P4  |2A4DH-3284 |Fire TV Stick 4K Select |Mediatek MT8698MCM |2025Q4 / KeplerOS aka VegaTvOS|
 |AFTMA08C15/mantra?|AZDQ9AW1RNF81 |M3N6RA? |?          |Fire TV Stick 4K Plus (2025) |Mediatek MT8696D |2025Q4|
 
-Dozer: was sold as Fire TV Stick Basic Edition with a non-voice remote CV98LM. (Found no sign whether that had a separate DSN prefix and/or TypeID.)  
-StickHD: in 2024 Amazon changed the retail product name to Fire TV Stick HD, came with an upgraded IR capable remote PA38CA.  
-SheldonPlus: the software loaded on the Stick 3rd Gen had Dolby Audio _decoding_ enabled, apart from that and the different remote it was the same physical device as the Stick Lite.  
-Mantra: software build is common with AFTKR/karat, has a stub version of Ambient Experience installed, which might be managed by TiramisuBootSupport.  
+Dozer: was also sold as Fire TV Stick Basic Edition with a non-voice remote CV98LM in specific regions.
+SheldonPlus: the software loaded on the Stick 3rd Gen had Dolby Audio _decoding_ enabled, apart from that license and the different remote it was the same physical device as the Stick Lite.  
+StickHD: in 2024 Amazon changed the retail product name to Fire TV Stick HD, came with an upgraded IR-capable remote PA38CA.  
+Mantra: software build is common with AFTKR/karat, has a stub version of Ambient Experience installed, which might be managed by TiramisuBootSupport?  
 
 
 ### Single Kindle e-ink reader
@@ -104,13 +104,13 @@ These were not in scope while compiling this table. For specifications see a ter
 Found a list of Kindle device type IDs here: https://github.com/NiLuJe/KindleTool/blob/master/tools/kindle_model_sort.py#L42
 |BuildModel / Codename | amznDtid | Model no | FCC ID | Retail name| SoC | Misc |
 |---                 |---       |---       |---     |---         |---  |---   |
-|KFBJWI/eanab	|A24H326H7TXQ18	|SY69JL |2AE6T-5782 |Kindle X Migu |Freescale i.MX6SL |2017H1 / PCB 30-001931 / R:201-160093 / Anatel 00965-16-01698 / DSN:G000MR / *Migu|
+|KFBJWI/eanab	|A24H326H7TXQ18	|SY69JL |2AE6T-5782 |Kindle X Migu |Freescale i.MX6SL |2017Q3 / PCB 30-001931 / R:201-160093 / Anatel 00965-16-01698 / DSN:G000MR / *Migu|
 
-Migu: China exclusive version, same device as the Kindle 8th Gen but runs a different software stack
+Migu: China exclusive version, same device as the Kindle 8th Gen but runs a different software stack (Android)
 
 
 ### Kindle Fire tablets
-(As of 2025-03-02 this is mostly a reformatted version of https://wikidevi.wi-cat.ru/Amazon_Kindle_Devices#Models with a few details added/clarified.)
+(Older models might have had multiple device type IDs: one for each device storage capacity and for cellular network type.)
 |BuildModel / Codename | amznDtid | Model no | FCC ID | Retail name| SoC | Misc |
 |---                   |---       |---       |---     |---         |---  |---   |
 |"Kindle Fire"/otter	|		|D01400?|	    |Kindle Fire (1st Gen) |TI OMAP4430HS |2011H2 / DSN prefix: D01E / blaze?|
