@@ -68,8 +68,8 @@ Octave2: Amazon clearly made small changes affecting the radio block when releas
 |AEORH/rhodes    |A2UONLFQW0PADH  |R85SD6  |2A8FC-8523 |Echo Show 8 3rd Gen |Amlogic POP1-R (AZ2 NPU)|2023Q4 / MLB 30-007873 / IC:28953-8523 / R:201-230031 / T:D23 0007 201 / DSN G092MM:Charcoal, G092R4:GlacierWhite|
 |?/galileo       |ADMKNMEVNL158   |G6A87E  |2A8UX-2892 |Echo Hub |Mediatek MT8169 |2024Q1 / linux-5.4.86 / IC:29429-2892 / KeplerOS / DSN:G092JK|
 |AEOCY/cypress   |AQ24620N8QD5Q   |CP38RE  |2A4DH-3877 |Echo Show 15 2nd Gen |Amlogic POP1-C (AZ2 NPU)|2024Q4 / IC:24273-3877 / R:201-230607 / DSN:G6G323? / 90%|
-|AEOSY/sycamore  |AZANTNEUTYY6L?  |SY7323  |2A4DH-7323 |Echo Show 21 |Amlogic POP1-C (AZ2 NPU)|2024Q4 / IC:24273-7323 / DSN:G6G3GD / 90%|
-|?/madeleine     |?               |MD6NE4  |2A4DH-6274 |Echo Show 8 (2025 release, 4th Gen) |Amazon Azma15? (AZ3 Pro NPU)|2025Q4 / R:201-240731 / 90%|
+|AEOSY/sycamore  |AZANTNEUTYY6L  |SY7323  |2A4DH-7323 |Echo Show 21 |Amlogic POP1-C (AZ2 NPU)|2024Q4 / IC:24273-7323 / DSN:G6G3GD |
+|?/madeleine     |A345JHMQDGG1M5 |MD6NE4  |2A4DH-6274 |Echo Show 8 (2025 release, 4th Gen) |Amazon Azma15? (AZ3 Pro NPU)|2025Q4 / R:201-240731 / 90%|
 |?/electra       |A2LLN0UXRW4N50  |E78T24  |2A4DH-7824 |Echo Show 11 (2025 release) |Amazon Azma15? (AZ3 Pro NPU)|2025Q4 / R:201-240732 / 90%|
 
 ### Fire TV streaming devices
