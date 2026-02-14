@@ -221,6 +221,7 @@ Kudos for the following websites & projects for supplying endless streams of inv
  * https://fhem.de
  * https://github.com/alandtse/alexa_media_player
  * https://github.com/Apollon77/ioBroker.alexa2
+ * https://github.com/chemelli74/aioamazondevices
  * https://github.com/roastedelectrons/IPSymconEchoRemote
  * https://github.com/tonesto7/echo-speaks
  * https://www.ifixit.com
