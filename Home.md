@@ -91,8 +91,9 @@ A mostly accurate specification comparison table is on Wikipedia: https://en.wik
 |AFTKM/mantra    |A1Q6UGEXJZWJQ0  |M3N6RA  |2A4DH-6392 |Fire TV Stick 4K 2nd Gen |Mediatek MT8696D |2023Q3 / FireOS8 / DSN:G072JN / *Mantra|
 |AFTKRT/karat     |A1WZKXFLI43K86  |K3R6AT  |2A4DH-6387 |Fire TV Stick 4K Max 2nd Gen |Mediatek MT8696T |2023Q3 / R:201-230164 / FireOS8 / DSN:G072JM|
 |?		 |?		  |L2593C  |2A4DH-8592 |Amazon Signage Stick |Mediatek MT8696T |2024H2 / DSN:G072JM|
-|AFTCA002/callie |?		  |CL32P4  |2A4DH-3284 |Fire TV Stick 4K Select |Mediatek MT8698MCM |2025Q4 / KeplerOS aka VegaTvOS|
+|AFTCA002/callie |?		  |CL32P4  |2A4DH-3284 |Fire TV Stick 4K Select |Mediatek MT8698MCM |2025Q4 / KeplerOS aka VegaTvOS 1.1|
 |AFTMA08C15/mantra_plus|AZDQ9AW1RNF81 |M3N6RA  |2A4DH-6392 |Fire TV Stick 4K Plus (2025) |Mediatek MT8696D |2025Q4 / FireOS8 / *MantraPlus|
+|AFTCL001/calypso|?               |C79G24  |2A4DH-7924 |Fire TV Stick HD 2nd Gen |Mediatek MT8698D |2026Q2 / KeplerOS aka VegaTvOS 1.1|
 
 Dozer: was also sold as Fire TV Stick Basic Edition with a non-voice remote CV98LM in specific regions.  
 SheldonPlus: the software loaded on the Stick 3rd Gen had Dolby Audio _decoding_ enabled, apart from that license and the different remote it was the same physical device as the Stick Lite.  
