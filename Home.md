@@ -46,6 +46,10 @@ These are purely technical identifiers only, for hackers/researchers. It is mean
 |?/baklava       |A3EH2E0YZ30OD6  |BV84J9  |2A8FA-6743      |Echo Spot (2024 release, 2nd Gen) |Mediatek MT8519AAAV (AZ2 NPU)|2024Q3 / linux-5.4.86 / R:201-230240 / MLB 30-008125 + MIC 30-008139 / KeplerOS / DSN GN42J2:OceanBlue, GN42ML:Black|
 |?/macaroon      |A1MR3F8QRZNAXI  |MA49CA  |2A4DH-4935      |Echo Dot Max (2025 release) |Amazon Azma11? (AZ3 NPU)|2025Q4 / R:201-240649 / 90%|
 |?/persimmon     |A2O2CEO9STBQID  |P8Z7MN  |2BFXH-1523      |Echo Studio (2025 release, 2nd Gen) |Amazon Azma15? (AZ3 Pro NPU)|2025Q4 / R:201-750145 / 90%|
+|?               |A2F3GMPF999TTM  |PE4Z26  |2BFXH-4985      |Echo Studio with Home Camera |2026Q4 / R:201-250076|
+|?               |?               |FS738N  |2A4DH-8512      |Echo Time |2026Q4 / R:201-260126|
+|?               |?               |LC25P8  |2A4DH-8579      |Echo Dot (2026 release) |2026Q4 / R:201-260119|
+
 
 Biscuit: got renamed to biscuit_puffin with the update to FireOS 6.  
 DonutCrumpet: the 3rd Gen Dot got a silent internal redesign in 2019 - instead of a single eMCP chip in Donut, the new version Crumpet contained separate DRAM and a smaller capacity raw NAND flash for storage, it also introduced a new I2C bus to drive the LED panel on the clock version.  
